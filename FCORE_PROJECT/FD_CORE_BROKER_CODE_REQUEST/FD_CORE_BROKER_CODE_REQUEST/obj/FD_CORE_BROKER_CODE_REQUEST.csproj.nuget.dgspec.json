@@ -1,0 +1,323 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST.csproj": {}
+  },
+  "projects": {
+    "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST.csproj",
+        "projectName": "FD_CORE_BROKER_CODE_REQUEST",
+        "projectPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST.csproj",
+        "packagesPath": "C:\\Users\\APPUSER1\\.nuget\\packages\\",
+        "outputPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\APPUSER1\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BAL\\FD_CORE_BROKER_CODE_REQUEST_BAL.csproj": {
+                "projectPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BAL\\FD_CORE_BROKER_CODE_REQUEST_BAL.csproj"
+              },
+              "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BO\\FD_CORE_BROKER_CODE_REQUEST_BO.csproj": {
+                "projectPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BO\\FD_CORE_BROKER_CODE_REQUEST_BO.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BAL\\FD_CORE_BROKER_CODE_REQUEST_BAL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BAL\\FD_CORE_BROKER_CODE_REQUEST_BAL.csproj",
+        "projectName": "FD_CORE_BROKER_CODE_REQUEST_BAL",
+        "projectPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BAL\\FD_CORE_BROKER_CODE_REQUEST_BAL.csproj",
+        "packagesPath": "C:\\Users\\APPUSER1\\.nuget\\packages\\",
+        "outputPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BAL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\APPUSER1\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BO\\FD_CORE_BROKER_CODE_REQUEST_BO.csproj": {
+                "projectPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BO\\FD_CORE_BROKER_CODE_REQUEST_BO.csproj"
+              },
+              "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_DAL\\FD_CORE_BROKER_CODE_REQUEST_DAL.csproj": {
+                "projectPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_DAL\\FD_CORE_BROKER_CODE_REQUEST_DAL.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BO\\FD_CORE_BROKER_CODE_REQUEST_BO.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BO\\FD_CORE_BROKER_CODE_REQUEST_BO.csproj",
+        "projectName": "FD_CORE_BROKER_CODE_REQUEST_BO",
+        "projectPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BO\\FD_CORE_BROKER_CODE_REQUEST_BO.csproj",
+        "packagesPath": "C:\\Users\\APPUSER1\\.nuget\\packages\\",
+        "outputPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BO\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\APPUSER1\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Http": {
+              "target": "Package",
+              "version": "[2.2.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_DAL\\FD_CORE_BROKER_CODE_REQUEST_DAL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_DAL\\FD_CORE_BROKER_CODE_REQUEST_DAL.csproj",
+        "projectName": "FD_CORE_BROKER_CODE_REQUEST_DAL",
+        "projectPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_DAL\\FD_CORE_BROKER_CODE_REQUEST_DAL.csproj",
+        "packagesPath": "C:\\Users\\APPUSER1\\.nuget\\packages\\",
+        "outputPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_DAL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\APPUSER1\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BO\\FD_CORE_BROKER_CODE_REQUEST_BO.csproj": {
+                "projectPath": "E:\\Working Drive\\100003238\\FDCORE_NEW_PROJECT\\FDCORE_OCT_2025\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST_BO\\FD_CORE_BROKER_CODE_REQUEST_BO.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[6.0.1, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Oracle.ManagedDataAccess.Core": {
+              "target": "Package",
+              "version": "[23.6.1, )"
+            },
+            "System.Data.OracleClient": {
+              "target": "Package",
+              "version": "[1.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

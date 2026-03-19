@@ -1,0 +1,307 @@
+﻿
+<div class="modal-dialog modal-dialog-scrollable modal-lg" id="lgmodal">
+    <div class="modal-content modalContCustm1" id="">
+
+        <!-- Modal Header -->
+        <div class="modal-header">
+            <h5 class="modal-title">GSTIN Registration</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" onclick="CloseGSTModal()"></button>
+        </div>
+        <div class="modal-header">
+            <label style="color: red;font-weight:bold;" id="ErrorMsg"></label>
+            <button class="btn btn-primary btnPrimary1" type="button" id="btnedit" style="
+    margin-right: 36%;display:none;
+" onclick="EDITGST();">EDIT</button>
+        </div>
+
+        <!-- Modal body -->
+        <div class="modal-body">
+
+            <div class="row">
+                <div class="pageContentInner">
+
+                    <div class="container-fluid">
+                        <div class="row">
+                            <h4 class="secHeadTextRed">Fill GSTIN</h4>
+                        </div>
+                        <div class="row1">
+                            <hr style="margin: 5px 0px;">
+                        </div>
+                        <div class="row">
+                            <div class="form-group formGroup2 ">
+                                <label for="" style="color: green">Please Provide your inputs in fileds for completing GSTIN Registration:</label>
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Entity Type<span class="colorRed"></span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtEntityNameGST" readonly="" autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Entity Code<span class="colorRed"></span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtEntityCodeGST" readonly="" autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Entity Name<span class="colorRed"></span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtEntityNameTypeGST" readonly="" autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Entity Source<span class="colorRed"></span></label>
+                                    <select class="form-select" id="ddlentitysource">
+                                        @*   <option value="0">Select</option>
+                                        <option value="M">Manual</option>
+                                        <option value="SA">Send Automailer</option>
+                                        <option value="SS">Send SMS</option> *@
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <h4 class="secHeadTextRed">GSTIN (GST Identification Number) Registration Information</h4>
+                        </div>
+                        <div class="row1">
+                            <hr style="margin: 5px 0px;">
+                        </div>
+                        <div class="row">
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Entity Type<span class="colorRed">*</span></label>
+                                    <select class="form-select" id="ddlEntityType">
+                                        @*  <option value="0">Select</option>
+                                        <option selected="selected" value="1">MMFSL VENDOR</option>
+                                        <option value="2">MMFSL RENT OWNER</option>
+                                        <option value="4">MMFSL DEALER</option>
+                                        <option value="6">MMFSL BROKER LOAN</option>
+                                        <option value="7">MMFSL FD BROKER</option>
+                                        <option value="9">MAMCPL VENDOR</option>
+                                        <option value="10">MIBL VENDOR</option>
+                                        <option value="11">MIBL DEBTORS</option>
+                                        <option value="12">MMFSL CUSTOMER</option>
+                                        <option value="13">MRHFL VENDOR</option>
+                                        <option value="14">MMFSL SME CUSTOMER</option>
+                                        <option value="15">MFCSR VENDOR</option>
+                                        *@
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Entity Code<span class="colorRed">*</span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtEntityCode" autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Entity Name<span class="colorRed"></span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtEntityNamee" autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Constitution<span class="colorRed">*</span></label>
+                                    <select class="form-select" id="ddlConstitution"><option value="0">Select</option><option value="I">INDIVIDUAL (ORDINARY RESIDENT)</option><option value="F">FIRM (RESIDENT REGISTER &amp; NON-REGISTER)</option><option value="H">HINDU UNDIVIDED FAMILY (RESIDENT)</option><option value="D">DOMESTIC COMPANY (PUBLIC &amp; PVT.)</option><option value="T">TRUST (REGISTERED &amp; NON-REGISTERED)</option><option value="B">BODY ON INDIVIDUAL</option><option value="L">LOCAL AUTHORITY</option><option value="G">GOVT</option><option value="J">ARTIFICIAL JURIDICAL PERSON</option><option value="A">AOP(ASSOCIATION OF PERSON)</option><option value="V">ESCO POONA</option><option value="S">ANJALI SOCIETY</option><option value="P">VCWT</option><option value="z">ZERO TDS</option></select>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">PAN<span class="colorRed">*</span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtPAN" autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">GST Registered Entity<span class="colorRed">*</span></label>
+                                    <select class="form-select" id="ddlregentity">
+                                        @*   <option value="0">Select</option>
+                                        <option value="Y">Yes</option>
+                                        <option value="N">No</option> *@
+
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">HSN Code &amp; SAC<span class="colorRed">*</span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txthsncode" autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Service Category<span class="colorRed"></span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtservicecategory" autocomplete="off">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <h4 class="secHeadTextRed">Primary Contact Details</h4>
+                        </div>
+                        <div class="row1">
+                            <hr style="margin: 5px 0px;">
+                        </div>
+                        <div class="row">
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Contact Name<span class="colorRed">*</span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtcontactno" autocomplete="off">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Pin Code<span class="colorRed">*</span></label>
+                                    <input type="number" class="form-control" placeholder="" id="txtpincodeGST" autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Location/Village<span class="colorRed">*</span></label>
+                                    @* <input type="text" class="form-control" placeholder="" id="ddlvillage" autocomplete="off"> *@
+                                    <select class="form-select" id="ddlvillage">
+                                        <option value="0">Select</option>
+                                        @*   <option value="0">Select</option>
+                                        <option value="Y">Yes</option>
+                                        <option value="N">No</option> *@
+
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Taluka<span class="colorRed">*</span></label>
+                                    @*  <input type="text" class="form-control" placeholder="" id="ddltaluka" autocomplete="off"> *@
+                                    <select class="form-select" id="ddltaluka">
+                                        <option value="0">Select</option>
+                                        @*   <option value="0">Select</option>
+                                        <option value="Y">Yes</option>
+                                        <option value="N">No</option> *@
+
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">District<span class="colorRed">*</span></label>
+
+                                    @*                                         <input type="text" class="form-control" placeholder="" id="ddlDistrict" readonly="" autocomplete="off"> *@
+                                    <select class="form-select" id="ddlDistrict">
+                                        <option value="0">Select</option>
+                                        @*   <option value="0">Select</option>
+                                        <option value="Y">Yes</option>
+                                        <option value="N">No</option> *@
+
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">State<span class="colorRed">*</span></label>
+                                    @* <input type="hidden" id="txtstatecode">
+                                    <input type="text" class="form-control" placeholder="" id="ddlstate" readonly="" autocomplete="off"> *@
+                                    <select class="form-select" id="ddlstate">
+                                        <option value="0">Select</option>
+                                        @*   <option value="0">Select</option>
+                                        <option value="Y">Yes</option>
+                                        <option value="N">No</option> *@
+
+                                    </select>
+                                </div>
+                            </div>
+
+
+
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Premises<span class="colorRed">*</span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtpremises" autocomplete="off">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Road Name<span class="colorRed">*</span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtroadname" autocomplete="off">
+                                </div>
+                            </div>
+
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Mobile No<span class="colorRed">*</span></label>
+                                    <input type="number" maxlength="10" class="form-control" placeholder="" id="txtmobileno" oninput="limitDigits(this,10);">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Phone No<span class="colorRed"></span></label>
+                                    <input type="number" maxlength="10" class="form-control" placeholder="" id="txtphoneno" oninput="limitDigits(this,10);">
+                                </div>
+                            </div>
+                            <div class="col-xl-3 col-lg-3 col-sm-4 col-12">
+                                <div class="form-group formGroup2">
+                                    <label for="">Email Id<span class="colorRed">*</span></label>
+                                    <input type="text" class="form-control" placeholder="" id="txtemailid" autocomplete="off">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="container text-center" style="margin-top: 10px;">
+                        <div class="row">
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                <button class="btn btn-primary btnPrimary1 my-1" type="button" id="btnsubmit">Submit</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container-fluid">
+                    <div class="col-12">
+                        <table class="table table-bordered" id="tblGSTDtl" style="display:none">
+                            <thead style="vertical-align: middle;">
+                                <tr class="table-header" style="">
+                                    <th scope="col" style="width: 60px;">GST Registration Status</th>
+                                    <th scope="col">State</th>
+                                    <th scope="col">GSTIN</th>
+                                    <th scope="col">District</th>
+                                    <th scope="col">Taluk</th>
+                                    <th scope="col">Location/Village</th>
+                                    <th scope="col">Premises</th>
+                                    <th scope="col">Road Name</th>
+                                    <th scope="col">Pin code</th>
+                                    <th scope="col">Mobile No</th>
+                                    <th scope="col">Phone No</th>
+                                    <th scope="col">Email id</th>
+                                    <th scope="col">Effective Date</th>
+                                </tr>
+                            </thead>
+
+                            <tbody style="vertical-align: middle; font-size: 12px; border-width: 1px !important;">
+                               </tbody>
+                        </table>
+                    </div>
+                    </div>
+                    <div class="container-fluid">
+                        <div class="row mt-2">
+                            <div class="form-group formGroup2 ">
+                                <label for=""><a href="https://mmfslweb.mfeka.com:9070/GSTReg/GST/GST_Registration.aspx">Click here</a> for visiting GST Registration Details of Mahindra Finacial Services &amp; Group Companies.</label>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer">
+
+            @*   <button type="button" class="btn btn-primary btnPrimary1 ml-3" data-bs-dismiss="modal" id="btnModalRmCodeOk">Ok</button> *@
+            <button type="button" class="btn btn-primary btnPrimary1" data-bs-dismiss="modal" onclick="CloseGSTModal()">Cancel</button>
+        </div>
+    </div>
+</div>

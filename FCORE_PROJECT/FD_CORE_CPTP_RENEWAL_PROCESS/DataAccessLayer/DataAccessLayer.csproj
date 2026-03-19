@@ -1,0 +1,58 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="FakesAssemblies\**" />
+    <EmbeddedResource Remove="FakesAssemblies\**" />
+    <None Remove="FakesAssemblies\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="6.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="6.0.0" />
+    <PackageReference Include="Microsoft.QualityTools.Testing.Fakes" Version="16.11.230815" />
+    <PackageReference Include="Oracle.ManagedDataAccess.Core" Version="3.21.50" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BusinessObject\BusinessObject.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AdditionalDesignTimeBuildInput Remove="FakesAssemblies\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Extension">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\Extension.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_CTLR_FOOTER">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\FD_CORE_CTLR_FOOTER.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_DB_HELPER">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\FD_CORE_DB_HELPER.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_EXCEPTION_UTILITY">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\FD_CORE_EXCEPTION_UTILITY.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_MENU">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\FD_CORE_MENU.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_USER_SESSION">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\FD_CORE_USER_SESSION.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

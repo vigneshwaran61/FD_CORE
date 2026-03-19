@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "FD_CORE_EP_RENEWAL_PROCESS": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:52681;http://localhost:52682"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\FD_CORE_BROKER_REQUEST.props" />
+</Project>

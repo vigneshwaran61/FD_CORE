@@ -1,0 +1,53 @@
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\bin\Debug\net6.0\BusinessObject.deps.json
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\bin\Debug\net6.0\BusinessObject.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\bin\Debug\net6.0\BusinessObject.pdb
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\bin\Debug\net6.0\Extension.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\bin\Debug\net6.0\FD_CORE_MENU.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\bin\Debug\net6.0\System.Data.OracleClient.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.csproj.AssemblyReference.cache
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.GeneratedMSBuildEditorConfig.editorconfig
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.AssemblyInfoInputs.cache
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.AssemblyInfo.cs
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.csproj.CoreCompileInputs.cache
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.csproj.CopyComplete
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\obj\Debug\net6.0\refint\BusinessObject.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.pdb
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\BusinessObject\obj\Debug\net6.0\ref\BusinessObject.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\BusinessObject.deps.json
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\BusinessObject.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\BusinessObject.pdb
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\Extension.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\FD_CORE_MENU.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\System.Data.OracleClient.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.csproj.AssemblyReference.cache
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.GeneratedMSBuildEditorConfig.editorconfig
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.AssemblyInfoInputs.cache
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.AssemblyInfo.cs
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.csproj.CoreCompileInputs.cache
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.csproj.CopyComplete
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\refint\BusinessObject.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.pdb
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\ref\BusinessObject.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\BusinessObject.deps.json
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\BusinessObject.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\BusinessObject.pdb
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\Extension.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\FD_CORE_MENU.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.csproj.AssemblyReference.cache
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.GeneratedMSBuildEditorConfig.editorconfig
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.AssemblyInfoInputs.cache
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.AssemblyInfo.cs
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.csproj.CoreCompileInputs.cache
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\Business.4FFE46AD.Up2Date
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\refint\BusinessObject.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\BusinessObject.pdb
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\BusinessObject\obj\Debug\net6.0\ref\BusinessObject.dll

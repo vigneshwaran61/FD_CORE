@@ -1,0 +1,61 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Common\**" />
+    <Compile Remove="Views\Home\**" />
+    <Compile Remove="wwwroot\Template\**" />
+    <Content Remove="Common\**" />
+    <Content Remove="Views\Home\**" />
+    <Content Remove="wwwroot\Template\**" />
+    <EmbeddedResource Remove="Common\**" />
+    <EmbeddedResource Remove="Views\Home\**" />
+    <EmbeddedResource Remove="wwwroot\Template\**" />
+    <None Remove="Common\**" />
+    <None Remove="Views\Home\**" />
+    <None Remove="wwwroot\Template\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BusinessObject\BusinessObject.csproj" />
+    <ProjectReference Include="..\DataAccessLayer\DataAccessLayer.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EPPlus" Version="5.8.8" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="6.0.7" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+    <PackageReference Include="Oracle.ManagedDataAccess.Core" Version="3.21.61" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Extension">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\Extension.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_CTLR_FOOTER">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\FD_CORE_CTLR_FOOTER.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_EXCEPTION_UTILITY">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\FD_CORE_EXCEPTION_UTILITY.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_MENU">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\FD_CORE_MENU.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_USER_SESSION">
+      <HintPath>\\172.30.0.194\aws_mig_nas\PublishFile\June\DLL\IMP\FD_CORE_USER_SESSION.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

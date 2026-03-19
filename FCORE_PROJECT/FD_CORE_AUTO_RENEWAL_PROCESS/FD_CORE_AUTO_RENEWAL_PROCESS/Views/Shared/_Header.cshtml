@@ -1,0 +1,55 @@
+﻿@using Microsoft.AspNetCore.Http;
+@inject IConfiguration Configuration;
+@model FD_CORE_USER_SESSION.SessionBO;
+@{
+    string CDNRootPath = @Configuration["AppSettings:AppCssCDNPath"];   
+}
+
+<header class="headerWrapper">
+    <nav class="navbar navbar-expand-md navbar-light bg-light navbarCustom">
+        <div class="container-fluid p-0">
+            <!-- Brand -->
+            <a class="navbar-brand" href="#"><img class="logo" src="@String.Concat(CDNRootPath,"images/MF-Logo.svg")" /></a>
+            <button class="btnToggleSidebar" type="button" id="idToggleDidebar">
+                <i class="fa fa-bars" aria-hidden="true"></i>
+            </button>
+
+            <!-- Toggler/collapsibe Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar links -->
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Home" asp-action="Home"><i class="fa fa-home"></i></a>
+                    </li>                   
+                    <li class="nav-item dropdown">
+                        @if (Model != null)
+                        {
+                            <button class="btn dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">                            
+                                <span id="txtEmpname">@Model.EmpName</span> ::  <span id="txtEmpCode">@Model.EmpCode</span> <br>
+                                <span id="txtbranchName">@Model.Branchname</span>
+                                <span id="txtbranch">@Model.Branch</span> ::  <span id="txtDeptname">@Model.Depname</span>
+                            </button>
+                        }
+                        <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                            <li>
+                                <a class="btn btn-primary btnPrimary1 class_logout" asp-controller="Home" asp-action="LogOut" title="Logout">
+                                    <i class="fa fa-sign-out"></i> Logout
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+</header>
+
+
+
+

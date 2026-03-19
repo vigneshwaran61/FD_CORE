@@ -1,0 +1,51 @@
+﻿<div class="modal-dialog modal-dialog-scrollable modal-lg">
+    <div class="modal-content modalContCustm1">
+
+        <!-- Modal Header -->
+        <div class="modal-header">
+            <h5 class="modal-title">RM Code Search</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <!-- Modal body -->
+        <div class="modal-body">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12">
+                    <div class="form-group formGroup2">
+                        <label for="lblFindModalRmCode">Find</label>
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="txtFindModalRmCode" />
+                            <div class="input-group-append">
+                                <button class="btn btn-primary btnInpGrp" type="button" id="btnModalRmCode">Find</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="table-responsive">
+                        <table class="table table-sm table-bordered table-hover" id="tbldetailRmCode">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Select</th>
+                                    <th scope="col">RM Code</th>
+                                    <th scope="col">RM Name</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div id="RmCodenav"></div>
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer">
+
+            <button type="button" class="btn btn-primary btnPrimary1 ml-3" data-bs-dismiss="modal" id="btnModalRmCodeOk">Ok</button>
+            <button type="button" class="btn btn-primary btnPrimary1" data-bs-dismiss="modal" onclick="ClearRMCode()">Cancel</button>
+        </div>
+    </div>
+</div>
+
+

@@ -1,0 +1,235 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BAL\\FD_CORE_BROKER_REQUEST_BAL.csproj": {}
+  },
+  "projects": {
+    "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BAL\\FD_CORE_BROKER_REQUEST_BAL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BAL\\FD_CORE_BROKER_REQUEST_BAL.csproj",
+        "projectName": "FD_CORE_BROKER_REQUEST_BAL",
+        "projectPath": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BAL\\FD_CORE_BROKER_REQUEST_BAL.csproj",
+        "packagesPath": "C:\\Users\\100004737.MAHFSL\\.nuget\\packages\\",
+        "outputPath": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BAL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\100004737.MAHFSL\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj": {
+                "projectPath": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj"
+              },
+              "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_DAL\\FD_CORE_BROKER_REQUEST_DAL.csproj": {
+                "projectPath": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_DAL\\FD_CORE_BROKER_REQUEST_DAL.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj",
+        "projectName": "FD_CORE_BROKER_REQUEST_BO",
+        "projectPath": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj",
+        "packagesPath": "C:\\Users\\100004737.MAHFSL\\.nuget\\packages\\",
+        "outputPath": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\100004737.MAHFSL\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Http": {
+              "target": "Package",
+              "version": "[2.2.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_DAL\\FD_CORE_BROKER_REQUEST_DAL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_DAL\\FD_CORE_BROKER_REQUEST_DAL.csproj",
+        "projectName": "FD_CORE_BROKER_REQUEST_DAL",
+        "projectPath": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_DAL\\FD_CORE_BROKER_REQUEST_DAL.csproj",
+        "packagesPath": "C:\\Users\\100004737.MAHFSL\\.nuget\\packages\\",
+        "outputPath": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_DAL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\100004737.MAHFSL\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj": {
+                "projectPath": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[6.0.1, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Oracle.ManagedDataAccess.Core": {
+              "target": "Package",
+              "version": "[3.21.50, )"
+            },
+            "System.Data.OracleClient": {
+              "target": "Package",
+              "version": "[1.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

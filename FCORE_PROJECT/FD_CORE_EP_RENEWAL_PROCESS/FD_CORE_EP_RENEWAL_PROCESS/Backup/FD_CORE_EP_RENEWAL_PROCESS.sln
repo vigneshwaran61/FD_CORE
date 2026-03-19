@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32210.238
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FD_CORE_EP_RENEWAL_PROCESS", "FD_CORE_EP_RENEWAL_PROCESS\FD_CORE_EP_RENEWAL_PROCESS.csproj", "{DD455C88-224A-43DC-B734-859C1CE90C97}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BusinessObject", "BusinessObject\BusinessObject.csproj", "{371A6E66-BD25-4BA7-B978-8436E9082C6F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DataAccessLayer", "DataAccessLayer\DataAccessLayer.csproj", "{938CC766-03BB-46EF-A016-9DF6A0C8FFEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DD455C88-224A-43DC-B734-859C1CE90C97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD455C88-224A-43DC-B734-859C1CE90C97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD455C88-224A-43DC-B734-859C1CE90C97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD455C88-224A-43DC-B734-859C1CE90C97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{371A6E66-BD25-4BA7-B978-8436E9082C6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{371A6E66-BD25-4BA7-B978-8436E9082C6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{371A6E66-BD25-4BA7-B978-8436E9082C6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{371A6E66-BD25-4BA7-B978-8436E9082C6F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{938CC766-03BB-46EF-A016-9DF6A0C8FFEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{938CC766-03BB-46EF-A016-9DF6A0C8FFEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{938CC766-03BB-46EF-A016-9DF6A0C8FFEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{938CC766-03BB-46EF-A016-9DF6A0C8FFEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DBD4650E-96DE-45D0-89F4-A4486ACE7863}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 4
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://172.30.21.200:8080/tfs/mmfss_fd_core_dev
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = BusinessObject\\BusinessObject.csproj
+		SccProjectName1 = BusinessObject
+		SccLocalPath1 = BusinessObject
+		SccProjectUniqueName2 = DataAccessLayer\\DataAccessLayer.csproj
+		SccProjectName2 = DataAccessLayer
+		SccLocalPath2 = DataAccessLayer
+		SccProjectUniqueName3 = FD_CORE_EP_RENEWAL_PROCESS\\FD_CORE_EP_RENEWAL_PROCESS.csproj
+		SccProjectName3 = FD_CORE_EP_RENEWAL_PROCESS
+		SccLocalPath3 = FD_CORE_EP_RENEWAL_PROCESS
+	EndGlobalSection
+EndGlobal

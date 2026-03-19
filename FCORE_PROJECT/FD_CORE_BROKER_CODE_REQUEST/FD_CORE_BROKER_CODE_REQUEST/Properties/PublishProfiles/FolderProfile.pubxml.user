@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>\\172.30.0.223\Central Document\100007022_Shashi\Publish\BrokerMst</_PublishTargetUrl>
+    <History>False|2025-08-13T05:36:34.0292893Z;True|2024-12-13T17:25:22.8753621+05:30;True|2024-12-13T17:23:00.9421972+05:30;True|2024-12-13T17:15:15.6176083+05:30;True|2024-12-12T15:17:24.7733137+05:30;True|2024-12-11T12:58:51.4508474+05:30;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

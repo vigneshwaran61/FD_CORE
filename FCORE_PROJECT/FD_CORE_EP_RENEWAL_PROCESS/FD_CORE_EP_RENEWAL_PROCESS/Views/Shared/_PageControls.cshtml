@@ -1,0 +1,131 @@
+﻿@inject IConfiguration Configuration;
+@inject IHttpContextAccessor HttpContextAccessor;
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers;
+@{
+    string CDNRootPath = @Configuration["AppSettings:AppCssCDNPath"];
+}
+<div class="row">
+    <div class="container-fluid">
+        <div class="topInfoActionMenu" data-spy="affix" data-offset-top="100">
+            <div class="topBtnSec">
+                <ul class="TopBarUl">
+                    <li>
+                        @if (HttpContextAccessor.HttpContext.Session.GetString("ADD") == "NO")
+                        {
+
+                            <button type="button" id="btnAdd" class="btn menuBtn" disabled>
+                                <img src="@String.Concat(CDNRootPath,"/images/Add-01.svg")" class="imgMenuBtn">
+                                <span class="spanText">ADD</span>
+                            </button>
+                        }
+                        else
+                        {
+                            <button type="button" id="btnAdd" class="btn menuBtn" disabled>
+                                <img src="@String.Concat(CDNRootPath,"/images/Add-01.svg")" class="imgMenuBtn">
+                                <span class="spanText">ADD</span>
+                            </button>
+                        }
+                    </li>
+                    <li>
+                        @if (HttpContextAccessor.HttpContext.Session.GetString("MOD") == "NO")
+                        {
+                            <button type="button" id="btnModify" class="btn menuBtn" disabled>
+                                <img src="@String.Concat(CDNRootPath,"/images/Edit-01.svg")" class="imgMenuBtn">
+                                <span class="spanText">Modify</span>
+                            </button>
+                        }
+                        else
+                        {
+                            <button type="button" id="btnModify" class="btn menuBtn" disabled>
+                                <img src="@String.Concat(CDNRootPath,"/images/Edit-01.svg")" class="imgMenuBtn">
+                                <span class="spanText">Modify</span>
+                            </button>
+                        }
+                    </li>
+                    <li>
+                        @if (HttpContextAccessor.HttpContext.Session.GetString("Save") == "NO")
+                        {
+                            <button type="button" id="btnSave" data-toggle="modal" data-target="#myModal" class="btn menuBtn" disabled>
+                                <img src="@String.Concat(CDNRootPath,"/images/Save-01.svg")" class="imgMenuBtn">
+                                <span class="spanText">Save</span>
+                            </button>
+                        }
+                        else
+                        {
+                            <button type="button" id="btnSave" data-toggle="modal" data-target="#myModal" class="btn menuBtn" disabled>
+                                <img src="@String.Concat(CDNRootPath,"/images/Save-01.svg")" class="imgMenuBtn">
+                                <span class="spanText">Save</span>
+                            </button>
+                        }
+                    </li>
+                    <li>
+                        @if (HttpContextAccessor.HttpContext.Session.GetString("QRY") == "NO")
+                        {
+                            <button type="button" id="btnQuery" class="btn menuBtn" disabled>
+                                <img src="@String.Concat(CDNRootPath,"/images/EnterQuery-01.svg")" class="imgMenuBtn">
+                                <span class="spanText">Query</span>
+                            </button>
+                        }
+                        else
+                        {
+                            <button type="button" id="btnQuery" class="btn menuBtn" disabled>
+                                <img src="@String.Concat(CDNRootPath,"/images/EnterQuery-01.svg")" class="imgMenuBtn">
+                                <span class="spanText">Query</span>
+                            </button>
+                        }
+                    </li>
+                    <li>
+                        @if (HttpContextAccessor.HttpContext.Session.GetString("DEL") == "NO")
+                        {
+                            <button type="button" id="btnDelete" class="btn menuBtn" disabled>
+                                <img src="@String.Concat(CDNRootPath,"/images/Delete-01.svg")" class="imgMenuBtn">
+                                <span class="spanText">Delete</span>
+                            </button>
+                        }
+                        else
+                        {
+                            <button type="button" id="btnDelete" class="btn menuBtn">
+                                <img src="@String.Concat(CDNRootPath,"/images/Delete-01.svg")" class="imgMenuBtn">
+                                <span class="spanText">Delete</span>
+                            </button>
+                        }
+                    </li>
+                    <li>
+                        <button type="button" id="btnCancel" class="btn menuBtn">
+                            <img src="@String.Concat(CDNRootPath,"/images/Clear-01.svg")" class="imgMenuBtn">
+                            <span class="spanText">Clear</span>
+                        </button>
+                    </li>
+
+                </ul>
+            </div>
+            <div class="topBreadCrum">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        @* <li class="breadcrumb-item"><a href="#">@Model.Mainmenu</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">
+                            @Model.Submenu
+                            <span id="txtUserAccessLevel"></span>
+                            </li>*@
+                        <li class="breadcrumb-item"><a href="#">@HttpContextAccessor.HttpContext.Session.GetString("FORM_NAME")</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">
+                            <span id="txtUserAccessLevel">@HttpContextAccessor.HttpContext.Session.GetString("USER_FORM_ACCESS_LEVEL")</span>
+                        </li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="container-fluid">
+        <div class="TopBarNotification">
+            <div class="TopBarDiv" id="lblmsg" style="display: block;">
+                Application Message Center :
+                <span id="SpanError"></span>
+                <button type="button" class="btn-close py-1 float-end" id="btnCloseAppMsgCen" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+</div>

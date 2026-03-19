@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Anjali\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\wwwroot\\AppJs\\BrokerMaster.js",
+      "PackagePath": "staticwebassets\\AppJs\\BrokerMaster.js"
+    },
+    {
+      "Id": "D:\\Anjali\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\wwwroot\\AppJs\\GSTIN_Registration.js",
+      "PackagePath": "staticwebassets\\AppJs\\GSTIN_Registration.js"
+    },
+    {
+      "Id": "D:\\Anjali\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\wwwroot\\AppJs\\GSTRegistration.js",
+      "PackagePath": "staticwebassets\\AppJs\\GSTRegistration.js"
+    },
+    {
+      "Id": "D:\\Anjali\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\wwwroot\\AppJs\\Validation.js",
+      "PackagePath": "staticwebassets\\AppJs\\Validation.js"
+    },
+    {
+      "Id": "D:\\Anjali\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\Anjali\\FD_CORE_BROKER_CODE_REQUEST\\FD_CORE_BROKER_CODE_REQUEST\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.FD_CORE_BROKER_CODE_REQUEST.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.FD_CORE_BROKER_CODE_REQUEST.props",
+      "PackagePath": "build\\FD_CORE_BROKER_CODE_REQUEST.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.FD_CORE_BROKER_CODE_REQUEST.props",
+      "PackagePath": "buildMultiTargeting\\FD_CORE_BROKER_CODE_REQUEST.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.FD_CORE_BROKER_CODE_REQUEST.props",
+      "PackagePath": "buildTransitive\\FD_CORE_BROKER_CODE_REQUEST.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

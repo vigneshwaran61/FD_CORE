@@ -1,0 +1,55 @@
+﻿@using Microsoft.AspNetCore.Http;
+@model FD_CORE_MENU.FD_Menu;
+
+@if (Model != null)
+{
+    <aside id="sidebar-wrapper" class="sidebarWrapper">
+        <div class="DivSearchOutr">
+            <input type="text" class="form-control ui-widget" id="search" placeholder="Search..." autocomplete="off">
+            <ul id="searchResult" class="filterMenu" style="display:none"></ul>
+        </div>
+        <ul class="navbar-nav sidebarNav" id="Menu">
+
+            @if (Model != null && Model.mainMenu != null)
+            {
+                @foreach (var result in Model.mainMenu)
+                {
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle menu_1" data-bs-toggle="dropdown" href="#" id="SubMenu0' + i + '">
+                            <span class="lft_menu_txt">@result.MenuName</span>
+                        </a>
+
+                        <div class="dropdown-menu MenuLevl2" id="FrontDeskMenu' + i + '">
+                            @foreach (var SubModule in Model.subMenu)
+                            {
+                                @if (result.MenuId == SubModule.MenuId)
+                                {
+                                    <div onclick="Click(this);" code="@SubModule.ProgramId;@SubModule.MenuId">
+                                        <a class="dropdown-item">
+                                            <span class="">@SubModule.SubMenuName</span>
+                                        </a>
+                                    </div>
+                                }
+                            }
+                        </div>
+                    </li>
+
+                }
+            }
+
+        </ul>
+    </aside>
+}
+else
+{
+    <aside id="sidebar-wrapper" class="sidebarWrapper">
+        <div class="DivSearchOutr">
+        <input type="text" class="form-control ui-widget" id="search" placeholder="Search..." autocomplete="off">
+        <ul id="searchResult" class="filterMenu" style="display:none"></ul>
+        </div>
+        <ul class="navbar-nav sidebarNav" id="Menu">
+        </ul>
+        </aside>
+}
+
+

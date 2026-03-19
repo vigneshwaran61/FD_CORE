@@ -1,0 +1,6 @@
+wwwroot\AppJs\BrokerMaster.js
+wwwroot\AppJs\GSTIN_Registration.js
+wwwroot\AppJs\GSTRegistration.js
+wwwroot\AppJs\Validation.js
+wwwroot\favicon.ico
+wwwroot\js\site.js

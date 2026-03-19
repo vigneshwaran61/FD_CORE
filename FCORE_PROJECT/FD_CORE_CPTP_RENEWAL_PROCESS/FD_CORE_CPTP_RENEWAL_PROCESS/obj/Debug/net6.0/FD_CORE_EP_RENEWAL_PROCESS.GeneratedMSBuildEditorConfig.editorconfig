@@ -1,0 +1,64 @@
+is_global = true
+build_property.TargetFramework = net6.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = FD_CORE_EP_RENEWAL_PROCESS
+build_property.RootNamespace = FD_CORE_EP_RENEWAL_PROCESS
+build_property.ProjectDir = E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\FD_CORE_EP_RENEWAL_PROCESS\
+build_property.RazorLangVersion = 6.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\FD_CORE_EP_RENEWAL_PROCESS
+build_property._RazorSourceGeneratorDebug = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/Default/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGVmYXVsdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/Error/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXJyb3JcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/FD_CORE_EP_RENEWAL_PROCESS/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRkRfQ09SRV9FUF9SRU5FV0FMX1BST0NFU1NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/Shared/_Footer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Gb290ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/Shared/_Header.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9IZWFkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/Shared/_Menu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9NZW51LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/Shared/_PageControls.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9QYWdlQ29udHJvbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/Shared/_Select.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9TZWxlY3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/Working Drive/100003344/NEW_TFS/FD_CORE_EP_RENEWAL_PROCESS/FD_CORE_EP_RENEWAL_PROCESS/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 

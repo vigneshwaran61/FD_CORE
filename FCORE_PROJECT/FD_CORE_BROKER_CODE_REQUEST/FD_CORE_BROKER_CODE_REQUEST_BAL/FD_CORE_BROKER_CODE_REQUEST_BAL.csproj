@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FD_CORE_BROKER_CODE_REQUEST_BO\FD_CORE_BROKER_CODE_REQUEST_BO.csproj" />
+    <ProjectReference Include="..\FD_CORE_BROKER_CODE_REQUEST_DAL\FD_CORE_BROKER_CODE_REQUEST_DAL.csproj" />
+  </ItemGroup>
+
+</Project>

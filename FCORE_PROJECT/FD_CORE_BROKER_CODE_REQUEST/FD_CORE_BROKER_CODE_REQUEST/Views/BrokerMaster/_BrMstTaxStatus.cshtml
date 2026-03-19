@@ -1,0 +1,52 @@
+﻿<div class="modal-dialog modal-dialog-scrollable modal-lg">
+    <div class="modal-content modalContCustm1">
+
+        <!-- Modal Header -->
+        <div class="modal-header">
+            <h5 class="modal-title">Income Tax Status Search</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <!-- Modal body -->
+        <div class="modal-body">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12">
+                    <div class="form-group formGroup2">
+                        <label for="lblFindModalTaxStatus">Find</label>
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="txtFindModalTaxStatus" />
+                            <div class="input-group-append">
+                                <button class="btn btn-primary btnInpGrp" type="button" id="btnModalTaxStatus">Find</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="table-responsive">
+                        <table class="table table-sm table-bordered table-hover" id="tbldetailTaxStatus">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Select</th>
+                                    <th scope="col">Misc_Desc</th>
+                                    <th scope="col">Misc_Cd </th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div id="taxnav"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal footer -->
+        <div class="modal-footer">
+
+            <button type="button" class="btn btn-primary btnPrimary1 ml-3" data-bs-dismiss="modal" id="btnModalTaxStatusOk">Ok</button>
+            <button type="button" class="btn btn-primary btnPrimary1" data-bs-dismiss="modal" onclick="ClearTaxStatus()">Cancel</button>
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="6.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="6.0.0" />
+    <PackageReference Include="Oracle.ManagedDataAccess.Core" Version="23.6.1" />
+    <PackageReference Include="System.Data.OracleClient" Version="1.0.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FD_CORE_BROKER_CODE_REQUEST_BO\FD_CORE_BROKER_CODE_REQUEST_BO.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="FD_CORE_DB_HELPER">
+      <HintPath>\\172.30.0.194\aws_mig_nas\ShashiY\net6.0\DLL\FD_CORE_DB_HELPER.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_EXCEPTION_UTILITY">
+      <HintPath>\\172.30.0.194\aws_mig_nas\ShashiY\net6.0\DLL\FD_CORE_EXCEPTION_UTILITY.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_USER_SESSION">
+      <HintPath>\\172.30.0.194\aws_mig_nas\ShashiY\net6.0\DLL\FD_CORE_USER_SESSION.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

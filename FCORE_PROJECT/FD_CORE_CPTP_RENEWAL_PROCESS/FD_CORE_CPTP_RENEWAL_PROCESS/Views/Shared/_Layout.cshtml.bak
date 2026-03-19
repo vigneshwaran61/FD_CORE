@@ -1,0 +1,509 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="generator" content="Bootply" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="description" content="Toggle Sidebar Menu and  HTML Template for your web page" />
+    <title>@ViewData["Title"] - MMFSL_WEB_FD_Core</title>
+    <link href="~/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/css/font-awesome.css" rel="stylesheet">
+    <link href="~/css/bootstrap-glyphicons.css" rel="stylesheet">
+    <link href="~/css/dashboard_inner.css?v2" rel="stylesheet">
+    <link href="~/css/media_query.css" rel="stylesheet">
+    <link href="~/css/dashboard_custom_styles.css" rel="stylesheet">
+
+    <!-- Include Date Range Picker -->
+    <link rel="stylesheet" href="~/css/bootstrap-datepicker3.css" />
+    <link rel="stylesheet" href="~/css/MF_FD_Style.css" />
+    <link rel="stylesheet" href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css">
+    @*<link rel="stylesheet" href="/resources/demos/style.css">*@
+
+</head>
+<body>
+    <partial name="_header" />
+   
+    <div id="wrapper" class="toggled1">
+        <div class="container-fluid main-container-head">
+
+            <div id="sidebar-wrapper">
+                <div class="DivSearchOutr">
+                    <input type="text" class="form-control ui-widget" id="search" placeholder="Search...">
+                    <ul id="searchResult" style="display:block"></ul>
+                </div>
+
+                <ul class="sidebar-nav" id="Menu">
+                    @*<li>
+                        <input type="text" class="form-control" id="search" placeholder="Search..." style="border-radius: 0;">
+                    </li>
+                    <li>
+                        <a href="#" class="menu_1 collapsed" data-toggle="MenuLevl2" id="SubMenu01" data-target="#" aria-expanded="false">
+                            <div class="lft_menu_icon">
+                                <img class="show_icon_menu" src="~/images/dashboard_inner_icons/BillingManagement2-01.svg">
+                                <img class="show_icon_menu_hover" src="~/images/dashboard_inner_icons/BillingManagement2-01.svg">
+                            </div>
+                            <span class="lft_menu_txt">Admin</span>
+                        </a>
+                        <ul class="MenuLevl2" id="FrontDeskMenu">
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span class="">KYC Verification / D</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>KYC Verification Entry</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>User Maintenance</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>Group Access Master Entry</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#" class="menu_1 collapsed" data-toggle="MenuLevl2" id="SubMenu04" data-target="#" aria-expanded="false">
+                            <div class="lft_menu_icon">
+                                <img class="show_icon_menu" src="~/images/dashboard_inner_icons/ManagementInformationSystems-01.svg">
+                                <img class="show_icon_menu_hover" src="~/images/dashboard_inner_icons/ManagementInformationSystems-01.svg">
+                            </div>
+                            <span class="lft_menu_txt">Reports</span>
+                        </a>
+                        <ul class="MenuLevl2" id="WardsMenu">
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>KYC Pending List</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>Repayment Register</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>Deposit Check List</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>Pre-closure Register</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="Service-Order-Cancellation-Ward.html">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>Service Order Cancellation</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#" class="menu_1 collapsed" data-toggle="MenuLevl2" id="SubMenu05" data-target="#" aria-expanded="false">
+                            <div class="lft_menu_icon">
+                                <img class="show_icon_menu" src="~/images/dashboard_inner_icons/ManagementInformationSystems-01.svg">
+                                <img class="show_icon_menu_hover" src="~/images/dashboard_inner_icons/ManagementInformationSystems-01.svg">
+                            </div>
+                            <span class="lft_menu_txt">Masters</span>
+                        </a>
+                        <ul class="MenuLevl2" id="OperationMenu">
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>From 15H Entry</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>Renewal/Repayment/Request</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>RBI Bank Master Entry</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="~/Master/Brokermaster">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>Broker Master</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>Folio Master</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>RBI Bank Master Approval</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#" class="menu_1 collapsed" data-toggle="MenuLevl2" id="SubMenu06" data-target="#" aria-expanded="false">
+                            <div class="lft_menu_icon">
+                                <img class="show_icon_menu" src="~/images/dashboard_inner_icons/ManagementInformationSystems-01.svg">
+                                <img class="show_icon_menu_hover" src="~/images/dashboard_inner_icons/ManagementInformationSystems-01.svg">
+                            </div>
+                            <span class="lft_menu_txt">Transaction</span>
+                        </a>
+                        <ul class="MenuLevl2" id="BillMenu">
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>FD Request Entry</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>FD Request Approval</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>FD Request Query</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>FD Excel Download</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <div class="lft_menu_icon">
+                                        <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                        <img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                                    </div>
+                                    <span>FD Soft Payment</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="li_line"></li>
+                    <li>
+                        <a href="#" class="menu_11 hover_yellow">
+                            <div class="lft_menu_icon">
+                                <img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">
+                            </div>
+                            <span class="lft_menu_txt" style="color: #000 !important">Logout</span>
+                        </a>
+                    </li>*@
+                </ul>
+            </div>
+
+            @*<div class="ui-widget">
+                <label for="tags">Tags: </label>
+                <input id="tags">
+            </div>*@
+            @*<section>
+                <main role="main" class="pb-3">*@
+                    @RenderBody()
+                @*</main>
+            </section>*@
+
+        </div>
+
+        <partial name="_footer" />
+
+    </div>
+    <script type="text/javascript" src="~/js/jquery.min.js"></script>
+    <script type="text/javascript" src="~/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="~/js/Custom.js?v3"></script>
+    <!--<script type="text/javascript" src="https://code.jquery.com/jquery-1.12.4.js?v2"></script>-->
+    <script type="text/javascript" src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    @*<script type="text/javascript" src="~/lib/bootstrap/dist/js/bootstrap.js"></script>*@
+
+
+    <script type="text/javascript" src="~/js/bootstrap-datepicker.min.js"></script>
+    <script src="~/js/PopUp.js"></script>
+
+
+
+
+    @RenderSection("Scripts", required: false)
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $.ajax({
+                url: '/BrokerMaster/GetMenuDetails',
+                type: 'Get',
+                cache: false,
+                async: true,
+                contentType: "application/json; charset=utf-8",
+                dataType: "json",
+                success: function (data) {
+                    /* console.log(data);*/
+                    console.log(data);
+                    console.log(data["subMenu"]);
+
+                    var mainmenu = data["mainMenu"]
+                    var submenu = data["subMenu"]
+                    
+                    var htmlstr = '';
+                    //buildMenu($('#Menu'), data);
+                    buildMenu(htmlstr, mainmenu, submenu);
+                    /*$('#Menu').menu();*/
+                }
+            });
+
+            function buildMenu(htmlstr, mainmenu, submenu) {
+                /*$('#Menu').html('');*/
+                console.log(mainmenu);
+                console.log(mainmenu[0]["MainMenuName"]);
+                htmlstr = '';
+                //htmlstr += '<li>';
+                //htmlstr += '<input type = "text" class="form-control" id = "search" placeholder = "Search..." style = "border-radius: 0;">';
+                //htmlstr += '</li>';
+                //$('#Menu').append(htmlstr);
+
+                $.each(mainmenu, function (i, Headerrow) {
+                    var htmlstr1 = '';
+                    var htmlstr2 = ''
+                    //var li = $('<li></li>');
+                    htmlstr1 += '<li>';
+                    htmlstr1 += '<a class="menu_1 collapsed" data-toggle="MenuLevl2" id="SubMenu0' + i + '" data-target="#" aria-expanded="false">';
+                    htmlstr1 += '<div class="lft_menu_icon">';
+                    //htmlstr1 += '<img class="show_icon_menu" src="~/images/dashboard_inner_icons/BillingManagement2-01.svg">';
+                    //htmlstr1 += '< img class="show_icon_menu_hover" src = "~/images/dashboard_inner_icons/BillingManagement2-01.svg" >';
+                    htmlstr1 += '</div >';
+                    htmlstr1 += ' <span class="lft_menu_txt">' + Headerrow["MainMenuName"] + '</span>';
+                    htmlstr1 += '</a>';
+
+                    //var ul = $('<ul></ul>');
+                    //ul.appendTo($('#Menu'));
+                    htmlstr2 = ''
+                    htmlstr2 += '<ul class="MenuLevl2" id="FrontDeskMenu' + i + '">';
+                    $.each(submenu, function (i, Bodyrow) {
+                        if (Headerrow["MainmenuId"] == Bodyrow["MainmenuId"]) {
+                            htmlstr2 += '<li>';
+                            htmlstr2 += '<a href="' + Bodyrow["Url"]+'">';
+                            htmlstr2 += '<div class="lft_menu_icon">';
+                            //htmlstr2 += '<img class="show_icon_menu1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">';
+                            //htmlstr2 += '<img class="show_icon_menu_hover1" src="~/images/dashboard_inner_icons/Clinical_Master_2-01.svg">';
+                            htmlstr2 += '</div>';
+                            htmlstr2 += '<span class="">' + Bodyrow["SubMenuName"] + '</span>';
+                            htmlstr2 += '</a>';
+                            htmlstr2 += '</li>';
+
+                            //$('#Menu').append(htmlstr2);
+                            //htmlstr1 += htmlstr2
+                        }
+
+                    });
+                    htmlstr2 += '</ul>';
+                    htmlstr1 += htmlstr2
+                    htmlstr1 += '</li>';
+
+                    //if (!this.isActive) {
+                    //    li.addClass("ui-state-disabled");
+                    //}
+
+                    $('#Menu').append(htmlstr1);
+                    //if (this.List && this.List.length > 0) {
+                    //    var ul = $('<ul></ul>');
+                    //    ul.appendTo($('#Menu'));
+                    //    buildMenu(ul, this.List);
+                    //}
+                });
+            }
+
+            setTimeout(function () {
+                var setMenuVal = '0';
+                $('.menu_1').on('click', function (e) {
+                    //e.preventDefault();
+                    var ClickedMenuId = $(this).attr('id');
+
+                    if (ClickedMenuId == setMenuVal) {
+                        if ($(this).hasClass('collapsed')) {
+                            $(this).removeClass('collapsed');
+                            $(this).siblings('.MenuLevl2').addClass('show');
+                        }
+                        else {
+                            $(this).addClass('collapsed');
+                            $(this).siblings('.MenuLevl2').removeClass('show');
+                        }
+                    }
+                    else {
+                        $('.menu_1').addClass('collapsed');
+                        $('.menu_1').siblings('.MenuLevl2').removeClass('show');
+                        $(this).removeClass('collapsed');
+                        $(this).siblings('.MenuLevl2').addClass('show');
+                        setMenuVal = ClickedMenuId;
+                    }
+                });
+                $("#search").keyup(function () {
+                    var search = $(this).val();
+
+                    if (search != "") {
+                        $("#Menu").hide();
+                        $.ajax({
+                            url: '/BrokerMaster/GetMenuDetails',
+                            type: 'Get',
+                            cache: false,
+                            async: true,
+                            contentType: "application/json; charset=utf-8",
+                            dataType: "json",
+                            success: function (data) {
+                                var submenu = data["subMenu"]
+                                var len = submenu.length;
+                                $("#searchResult").empty();
+
+                                for (var i = 0; i < len; ++i) {
+                                    var strmatch;
+                                    var id = submenu[i]['MainmenuId'];
+                                    var name = submenu[i]['SubMenuName'];
+                                    var urlhtml = ''
+                                    urlhtml += '<a href="' + submenu[i]["Url"]+'">';
+                                    urlhtml += '<li value=' + submenu[i]["MainmenuId"] + '>' + name + '</li></a>';
+                                    $("#searchResult").append(urlhtml)
+
+                                    //var regex = new RegExp(search, 'i'); 	// Create a regex object (a constructor).
+                                    //var filtered = submenu[i]['SubMenuName'].filter(item => regex.test(item));	// Tests for a match.
+                                   // strmatch = filtered;
+
+                                    //if ((submenu[i]['SubMenuName'].substring(0, search.length)) === search) {
+                                    //if (submenu[i]['SubMenuName'].contains(search)) {
+                                    //    $("#searchResult").append("<li value='" + submenu[i]['SubmenuId'] + "'>" + submenu[i]['SubMenuName'] + "</li>")
+                                    //}
+                                }
+
+                                //for (var i = 0; i < len; i++) {
+                                //    var id = submenu[i]['MainmenuId'];
+                               
+
+                                //    var re = new RegExp(name, 'i');
+                                //    $("#searchResult").append("<li value=>" + re + "</li>")
+
+                                //    //$("#search").autocomplete({
+                                //    //    source: name
+                                //    //    //$("#searchResult").append("<li value='" + id + "'>" + name + "</li>")
+                                //    //});
+
+                                //}
+
+                                //// binding click event to li
+                                //$("#searchResult li").bind("click", function () {
+                                //    setText(this);
+                                //});
+                            }
+                        });
+                    }
+                    else {
+                        $("#searchResult").empty();
+                        $("#Menu").show();
+                    }
+                });
+
+            }, 1000);
+
+        });
+        
+        $(function () {
+            var availableTags = [
+                "ActionScript",
+                "AppleScript",
+                "Asp",
+                "BASIC",
+                "C",
+                "C++",
+                "Clojure",
+                "COBOL"
+
+            ];
+            $("#search").autocomplete({
+                source: availableTags
+            });
+
+        });
+
+    </script>
+
+</body>
+</html >
+

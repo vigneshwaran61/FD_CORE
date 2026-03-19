@@ -1,0 +1,304 @@
+﻿@inject IConfiguration Configuration;
+@{
+    ViewData["Title"] = "Index";
+    Layout = "_Layout";
+    string CDNRootPath = @Configuration["AppSettings:AppCssCDNPath"];
+}
+<link rel="stylesheet" href="https://uat-fixeddeposit.mfeka.com:4431/WA_FD_CORE_CDN_DEV_V1/lib/datetextentry/jquery-datetextentry.min.css" />
+<link rel="stylesheet" href="https://uat-fixeddeposit.mfeka.com:4431/WA_FD_CORE_CDN_DEV_V1/css/bootstrap-datepicker3.min.css" />
+ <div class="pageContentInner" id="divMain">
+
+                    <div class="container-fluid">
+                        <div class="row pt-2">
+                            <div class="col-lg-8 col-md-8 col-sm-12 col-12">
+                                <div class="card bg-light text-dark mb-2">
+                                    <div class="card-body px-2 py-0">
+                                        <div class="row">
+                                            <div class="col-xl-6 col-lg-6 col-md-9 col-sm-12 col-12">
+                                                <div class="form-group formGroup2" id="Div_MonthEndDate">
+                                                    <label for="">Processing Date</label>
+                                                    <input type="text" class="form-control class_dateInsert" placeholder="" id="txt_ProcessDate">
+                                                </div>
+                                            </div>
+                                            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6 col-12">
+                                                <div class="form-group formGroup2">
+                                                    <label for="" class="d-sm-block d-none">&nbsp;</label>
+                                                    <button type="submit" class="btn btn-primary btnPrimary1" id="btn_Process">Process</button>
+                                                </div>
+                                            </div>
+                                            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                                                <div class="form-group formGroup2">
+                                                    <label for="" class="d-sm-block d-none">&nbsp;</label>
+                                                    <button type="button" class="btn btn-primary btnImgPrimary1 mx-2" id="btn_Quit" title="Quit">
+                                                        <i class="fa fa-external-link" aria-hidden="true"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="row">
+                                            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6 col-12">
+                                                <div class="form-group formGroup2">
+                                                    <label for="" class="d-sm-block d-none">&nbsp;</label>
+                                                    <button type="submit" class="btn btn-primary btnPrimary1" id="btn_Excel">Export To Excel</button>
+                                                </div>
+                                            </div>
+                                            </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-lg-8 col-md-8 col-sm-12 col-12">
+                                <div class="card bg-light text-dark mb-2">
+                                    <div class="card-body px-1 py-1">
+                                        <div class="row">
+                                            <div class="col-12 h-50">
+                                                <div class="form-group formGroup2 mb-0">
+                                                    <textarea class="form-control" style="height:300px;" id="txt_textarea"></textarea>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+  </div>
+<!======================DATE VALIDATION=========================================================================>
+  <div class="modal" id="MyValidationModal">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content modalContCustm1">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h5 class="modal-title" id="MsgModelHeader">Forms</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="MyValidationModal"></button>
+            </div>
+
+            <!-- Modal body -->
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="form-group formGroup2">
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="table-responsive">
+                            <label id="lbl_ModalMsg"></label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal footer -->
+            <div class="modal-footer">
+                <button type="button" id="btn_Validationok" class="btn btn-primary btnPrimary1" data-bs-dismiss="MyValidationModal">Ok</button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!=======================================PROCESS MODAL=============================================================>
+<div class="modal" id="MyProcessModal">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content modalContCustm1">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h5 class="modal-title" id="MsgModelHeader">Forms</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="MyProcessModal"></button>
+            </div>
+
+            <!-- Modal body -->
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="form-group formGroup2">
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="table-responsive">
+                            <label id="lbl_ProcessModalMsg"></label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal footer -->
+            <div class="modal-footer">
+                <button type="button" id="btn_Processok" class="btn btn-primary btnPrimary1" data-bs-dismiss="MyProcessModal">Ok</button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!=========================================PROCESS VALIDATION MADEL=====================================================>
+<div class="modal" id="MyProcessValidationModal">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content modalContCustm1">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h5 class="modal-title" id="MsgModelHeader">Forms</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="MyProcessValidationModal"></button>
+            </div>
+
+            <!-- Modal body -->
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="form-group formGroup2">
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="table-responsive">
+                            <label id="lbl_ProcessValidationModalMsg"></label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal footer -->
+            <div class="modal-footer">
+                <button type="button" id="btn_ProcessValidationok" class="btn btn-primary btnPrimary1" data-bs-dismiss="MyProcessModal">Ok</button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+<!====================================CLEAR MODAL===================================================================>
+
+<div class="modal" id="myClearModal">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content modalContCustm1">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h5 class="modal-title">Clear Conformation...</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="myClearModal"></button>
+            </div>
+
+            <!-- Modal body -->
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="form-group formGroup2">
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="table-responsive">
+                            <label id="lbl_CancelModalMsg"></label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal footer -->
+            <div class="modal-footer">
+                <button type="button" id="btn_clearok" class="btn btn-primary btnPrimary1" data-bs-dismiss="myClearModal">Yes</button>
+                <button type="button" id="btn_clearNo" class="btn btn-primary btnPrimary1" data-bs-dismiss="myClearModal">No</button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!======================================BROKERAGE PROCESS CONFIRMATION MODAL=========================================>
+<div class="modal" id="myProcessConfirmationModal">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content modalContCustm1">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h5 class="modal-title">Brokerage Process Confirmation...</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="myProcessConfirmationModal"></button>
+            </div>
+
+            <!-- Modal body -->
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="form-group formGroup2">
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="table-responsive">
+                            <label id="lbl_ProcessConfirmationModalMsg"></label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal footer -->
+            <div class="modal-footer">
+                <button type="button" id="btn_ProcessConfirmationYes" class="btn btn-primary btnPrimary1" data-bs-dismiss="myProcessConfirmationModal">Yes</button>
+                <button type="button" id="btn_ProcessConfirmationNo" class="btn btn-primary btnPrimary1" data-bs-dismiss="myProcessConfirmationModal">No</button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!=====================================BROKERAGE PROCESS CANCELLED MODAL===============================================>
+<div class="modal" id="MyProcessCancellModal">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content modalContCustm1">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h5 class="modal-title" id="MsgModelHeader">Forms</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="MyProcessCancellModal"></button>
+            </div>
+
+            <!-- Modal body -->
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="form-group formGroup2">
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="table-responsive">
+                            <label id="lbl_ProcessCancellModalMsg"></label>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal footer -->
+            <div class="modal-footer">
+                <button type="button" id="btn_ProcessCancellok" class="btn btn-primary btnPrimary1" data-bs-dismiss="MyProcessCancellModal">Ok</button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+ <script type="text/javascript" src="https://uat-fixeddeposit.mfeka.com:4431/WA_FD_CORE_CDN_DEV_V1/lib/datetextentry/jquery-datetextentry.min.js"></script>
+<script type="text/javascript" src="~/AppJs/FD_CORE_EP_RENEWAL_PROCESS.js"></script>

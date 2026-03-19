@@ -1,0 +1,118 @@
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.deps.json
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.AssemblyReference.cache
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfoInputs.cache
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfo.cs
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.CoreCompileInputs.cache
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\refint\FD_CORE_BROKER_MST_DAL.dll
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\ref\FD_CORE_BROKER_MST_DAL.dll
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.dll
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.pdb
+E:\Working Drive\23158428\FDCore_Technology_Upgradation\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.CopyComplete
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.deps.json
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.dll
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_EXCEPTION_UTILITY.dll
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_MENU.dll
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\Extension.dll
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.pdb
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.AssemblyReference.cache
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfoInputs.cache
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfo.cs
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.CoreCompileInputs.cache
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.CopyComplete
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\refint\FD_CORE_BROKER_MST_DAL.dll
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+D:\Working Drive\100003238\FD Core TFS DEV\FD_CORE_BROKER_MASTER\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\ref\FD_CORE_BROKER_MST_DAL.dll
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.deps.json
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.dll
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_EXCEPTION_UTILITY.dll
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_MENU.dll
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\Extension.dll
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.pdb
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.AssemblyReference.cache
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfoInputs.cache
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfo.cs
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.CoreCompileInputs.cache
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_.D232C28A.Up2Date
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\refint\FD_CORE_BROKER_MST_DAL.dll
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+D:\100003344\TFS\mmfss-repo-fd-core-broker-master-2b92e6109260\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\ref\FD_CORE_BROKER_MST_DAL.dll
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.deps.json
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.dll
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_EXCEPTION_UTILITY.dll
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_MENU.dll
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\Extension.dll
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.pdb
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\Extension.pdb
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.AssemblyReference.cache
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfoInputs.cache
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfo.cs
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.CoreCompileInputs.cache
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_.D232C28A.Up2Date
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\refint\FD_CORE_BROKER_MST_DAL.dll
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+D:\100007022_ShashiYadav\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\ref\FD_CORE_BROKER_MST_DAL.dll
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.AssemblyReference.cache
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.GeneratedMSBuildEditorConfig.editorconfig
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfoInputs.cache
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfo.cs
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.CoreCompileInputs.cache
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\refint\FD_CORE_BROKER_MST_DAL.dll
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.deps.json
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.dll
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_EXCEPTION_UTILITY.dll
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_MENU.dll
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\Extension.dll
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.pdb
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\Extension.pdb
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_.D232C28A.Up2Date
+\\172.30.0.194\aws_mig_nas\ShashiY\mmfss-repo-fd-core-broker-master-aadddb9ddc0f\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\ref\FD_CORE_BROKER_MST_DAL.dll
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.deps.json
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.dll
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_EXCEPTION_UTILITY.dll
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_MENU.dll
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\Extension.dll
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\FD_CORE_BROKER_MST_BO.pdb
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\bin\Debug\net6.0\Extension.pdb
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.AssemblyReference.cache
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfoInputs.cache
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.AssemblyInfo.cs
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.csproj.CoreCompileInputs.cache
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_.D232C28A.Up2Date
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.dll
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\refint\FD_CORE_BROKER_MST_DAL.dll
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\FD_CORE_BROKER_MST_DAL.pdb
+D:\Anjali\New Boker Maker Checker\FD_CORE_BROKER_MST_DAL\obj\Debug\net6.0\ref\FD_CORE_BROKER_MST_DAL.dll

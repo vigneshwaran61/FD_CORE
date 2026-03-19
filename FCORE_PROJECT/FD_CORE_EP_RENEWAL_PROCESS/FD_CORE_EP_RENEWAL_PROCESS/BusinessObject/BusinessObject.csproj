@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Extension">
+      <HintPath>..\..\..\DLL\Extension.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_MENU">
+      <HintPath>..\..\..\DLL\FD_CORE_MENU.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_USER_SESSION">
+      <HintPath>..\..\..\DLL\FD_CORE_USER_SESSION.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

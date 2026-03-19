@@ -1,0 +1,67 @@
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\DataAccessLayer.deps.json
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\DataAccessLayer.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\DataAccessLayer.pdb
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\BusinessObject.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\Extension.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_CTLR_FOOTER.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_EXCEPTION_UTILITY.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_MENU.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\System.Data.OracleClient.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\BusinessObject.pdb
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.csproj.AssemblyReference.cache
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.AssemblyInfoInputs.cache
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.AssemblyInfo.cs
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.csproj.CopyComplete
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\obj\Debug\net6.0\refint\DataAccessLayer.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.pdb
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\obj\Debug\net6.0\ref\DataAccessLayer.dll
+E:\Working Drive\100003344\NEW FD CORE TFS\FD_CORE_BROKERAGE_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_RBI_BNK_MST_ENT_BO.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_RBI_BNK_MST_ENT_BO.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\DataAccessLayer.deps.json
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\DataAccessLayer.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\DataAccessLayer.pdb
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\BusinessObject.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\Extension.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_CTLR_FOOTER.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_EXCEPTION_UTILITY.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_MENU.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\System.Data.OracleClient.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\BusinessObject.pdb
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.csproj.AssemblyReference.cache
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.AssemblyInfoInputs.cache
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.AssemblyInfo.cs
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.csproj.CopyComplete
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\refint\DataAccessLayer.dll
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.pdb
+E:\Working Drive\100003344\NEW_TFS\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\ref\DataAccessLayer.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\DataAccessLayer.deps.json
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\DataAccessLayer.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\DataAccessLayer.pdb
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\BusinessObject.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\Extension.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_CTLR_FOOTER.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_DB_HELPER.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_EXCEPTION_UTILITY.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_MENU.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\FD_CORE_USER_SESSION.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\bin\Debug\net6.0\BusinessObject.pdb
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.csproj.AssemblyReference.cache
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.AssemblyInfoInputs.cache
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.AssemblyInfo.cs
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.csproj.CoreCompileInputs.cache
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAcce.E67BD773.Up2Date
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\refint\DataAccessLayer.dll
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\DataAccessLayer.pdb
+D:\Anil Yadav\FDCORE\Shraddha\FD_CORE_EP_RENEWAL_PROCESS\DataAccessLayer\obj\Debug\net6.0\ref\DataAccessLayer.dll

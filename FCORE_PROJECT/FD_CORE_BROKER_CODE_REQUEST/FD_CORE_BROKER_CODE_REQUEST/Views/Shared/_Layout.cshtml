@@ -1,0 +1,110 @@
+﻿@using FD_CORE_BROKER_MST_BO;
+@using FD_CORE_CTLR_FOOTER;
+@inject IConfiguration Configuration;
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers;
+@{
+    string CDNRootPath = @Configuration["AppSettings:AppCssCDNPath"];
+    AppLayoutModel app = new AppLayoutModel();
+    app = app.Get(Context);
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="description" content="Mahindra Finance - Core" />
+    <title>Mahindra Finance</title>
+    <link rel="shortcut icon" href="@String.Concat(CDNRootPath,"favicon.ico")" type="image/x-icon" />
+    <link rel="stylesheet" href="@String.Concat(CDNRootPath,"css/bootstrap.min.css")" type="text/css">
+    <link rel="stylesheet" href="@String.Concat(CDNRootPath,"css/font-awesome.min.css")" type="text/css">
+    <link rel="stylesheet" href="@String.Concat(CDNRootPath,"css/style.css")" type="text/css">
+    <link rel="stylesheet" href="@String.Concat(CDNRootPath,"css/formstyle.css")" type="text/css">
+    <link rel="stylesheet" href="@String.Concat(CDNRootPath,"css/modalstyle.css")" type="text/css">
+    <script src="@String.Concat(CDNRootPath,"js/jquery.min.js")" type="text/javascript"></script>
+    <script src="@String.Concat(CDNRootPath,"js/popper.min.js")" type="text/javascript"></script>
+    <script src="@String.Concat(CDNRootPath,"js/bootstrap.min.js")" type="text/javascript"></script>
+    <script src="@String.Concat(CDNRootPath,"js/Utility.js")" type="text/javascript"></script>
+</head>
+<body>
+    <!-- preloader div -->
+
+        <div class="class_pageLoader" id="preloader" style="display: block;">
+            <div class="pageLoaderInner">
+                <div class="pageLoaderBox">
+                    <div class="spinner-border" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p class="pageLoaderBoxText">Loading</p>
+                </div>
+            </div>
+        </div>
+        <!-- //preloader div -->
+        <div class="wrapper">
+            @{
+                await Html.RenderPartialAsync("~/Views/Shared/_Header.cshtml", app.dtl);
+            }
+            <!-- Sidebar -->
+        
+
+            @{
+                await Html.RenderPartialAsync("~/Views/Shared/_Menu.cshtml", app.AppMenu);
+            }
+
+            <!-- /#sidebar-wrapper -->
+            <!-- Page Content -->
+            <div class="contentWrapper" id="page-content-wrapper">
+                <div class="pageContentMain">
+                     @{
+                        await Html.RenderPartialAsync("~/Views/Shared/_PageControls.cshtml");
+                      }
+                    @RenderBody()
+                </div>
+                <component type="typeof(FooterComponent)" render-mode="ServerPrerendered" />
+            </div>
+            <!-- /#Page Content -->
+        </div>
+        <script type="text/javascript">
+
+            $('#idToggleDidebar').on('click', function () {
+                if ($(window).width() < 992) {
+                    //below 992px page-content-wrapper not shrink on toggle
+                    if ($('.sidebarWrapper').width() != 0) {
+                        document.getElementById("sidebar-wrapper").style.width = "0";
+                        document.getElementById("sidebar-wrapper").style.opacity = "0";
+                        document.getElementById("page-content-wrapper").style.marginLeft = "0";
+                    }
+                    else {
+                        document.getElementById("sidebar-wrapper").style.width = "200px";
+                        document.getElementById("sidebar-wrapper").style.opacity = "1";
+                        document.getElementById("page-content-wrapper").style.marginLeft = "0";
+                    }
+                }
+                else {
+                    if ($('.sidebarWrapper').width() != 0) {
+                        document.getElementById("sidebar-wrapper").style.width = "0";
+                        document.getElementById("sidebar-wrapper").style.opacity = "0";
+                        document.getElementById("page-content-wrapper").style.marginLeft = "0";
+                    }
+                    else {
+                        document.getElementById("sidebar-wrapper").style.width = "200px";
+                        document.getElementById("sidebar-wrapper").style.opacity = "1";
+                        document.getElementById("page-content-wrapper").style.marginLeft = "200px";
+                    }
+                }
+
+            })
+        </script>
+        <script type="text/javascript">
+            $(window).on('scroll', function (event) {
+                var scrollValue = $(window).scrollTop();
+                if (scrollValue > 100) {
+                    $('.topInfoActionMenu').addClass('affixTop').css('width', $('.pageContentMain').width());
+                } else {
+                    $('.topInfoActionMenu').removeClass('affixTop').css('width', '100%');
+                }
+            });
+        </script>    
+    <script asp-append-version="true" type="text/javascript" src="~/js/site.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
+

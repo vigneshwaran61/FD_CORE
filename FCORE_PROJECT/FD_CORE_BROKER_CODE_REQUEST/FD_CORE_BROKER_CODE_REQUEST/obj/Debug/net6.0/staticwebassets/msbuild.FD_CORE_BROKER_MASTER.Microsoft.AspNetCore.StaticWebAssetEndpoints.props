@@ -1,0 +1,52 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/FD_CORE_BROKER_MASTER/AppJs/BrokerMaster.06u2f6b92z.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\AppJs\BrokerMaster.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"06u2f6b92z"},{"Name":"integrity","Value":"sha256-yMOpTyNYAUb0GI\u002BTr9QrPfpRrLz9H6QFvnktxejKljI="},{"Name":"label","Value":"_content/FD_CORE_BROKER_MASTER/AppJs/BrokerMaster.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"81245"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022yMOpTyNYAUb0GI\u002BTr9QrPfpRrLz9H6QFvnktxejKljI=\u0022"},{"Name":"Last-Modified","Value":"Thu, 21 Nov 2024 06:15:10 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FD_CORE_BROKER_MASTER/AppJs/BrokerMaster.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\AppJs\BrokerMaster.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-yMOpTyNYAUb0GI\u002BTr9QrPfpRrLz9H6QFvnktxejKljI="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"81245"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022yMOpTyNYAUb0GI\u002BTr9QrPfpRrLz9H6QFvnktxejKljI=\u0022"},{"Name":"Last-Modified","Value":"Thu, 21 Nov 2024 06:15:10 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FD_CORE_BROKER_MASTER/AppJs/Validation.iikems9som.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\AppJs\Validation.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"iikems9som"},{"Name":"integrity","Value":"sha256-pkoxyUrFy7q97\u002Bl4DsMUVNEjlI8Yro7FYaKalxNcHgE="},{"Name":"label","Value":"_content/FD_CORE_BROKER_MASTER/AppJs/Validation.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"57585"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022pkoxyUrFy7q97\u002Bl4DsMUVNEjlI8Yro7FYaKalxNcHgE=\u0022"},{"Name":"Last-Modified","Value":"Fri, 06 Dec 2024 09:15:17 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FD_CORE_BROKER_MASTER/AppJs/Validation.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\AppJs\Validation.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-pkoxyUrFy7q97\u002Bl4DsMUVNEjlI8Yro7FYaKalxNcHgE="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"57585"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022pkoxyUrFy7q97\u002Bl4DsMUVNEjlI8Yro7FYaKalxNcHgE=\u0022"},{"Name":"Last-Modified","Value":"Fri, 06 Dec 2024 09:15:17 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FD_CORE_BROKER_MASTER/favicon.61n19gt1b8.ico">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\favicon.ico'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"61n19gt1b8"},{"Name":"integrity","Value":"sha256-Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="},{"Name":"label","Value":"_content/FD_CORE_BROKER_MASTER/favicon.ico"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5430"},{"Name":"Content-Type","Value":"image/x-icon"},{"Name":"ETag","Value":"\u0022Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 21 Nov 2024 06:15:10 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FD_CORE_BROKER_MASTER/favicon.ico">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\favicon.ico'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"5430"},{"Name":"Content-Type","Value":"image/x-icon"},{"Name":"ETag","Value":"\u0022Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\u0022"},{"Name":"Last-Modified","Value":"Thu, 21 Nov 2024 06:15:10 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FD_CORE_BROKER_MASTER/js/site.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\site.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-t9a0DocHqYvUw8OKjdnpHg4Qt83YvJTcF9bSIuObApg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"3934"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022t9a0DocHqYvUw8OKjdnpHg4Qt83YvJTcF9bSIuObApg=\u0022"},{"Name":"Last-Modified","Value":"Thu, 21 Nov 2024 06:15:10 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/FD_CORE_BROKER_MASTER/js/site.tvdgfw5t6n.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\site.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"tvdgfw5t6n"},{"Name":"integrity","Value":"sha256-t9a0DocHqYvUw8OKjdnpHg4Qt83YvJTcF9bSIuObApg="},{"Name":"label","Value":"_content/FD_CORE_BROKER_MASTER/js/site.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"3934"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022t9a0DocHqYvUw8OKjdnpHg4Qt83YvJTcF9bSIuObApg=\u0022"},{"Name":"Last-Modified","Value":"Thu, 21 Nov 2024 06:15:10 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

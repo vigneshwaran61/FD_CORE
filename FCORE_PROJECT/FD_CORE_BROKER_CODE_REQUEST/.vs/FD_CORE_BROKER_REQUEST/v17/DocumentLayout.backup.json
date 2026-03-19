@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60C8987A-B1FE-467C-BFEE-2742150E2852}|FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST.csproj|d:\\vishnu t\\broker maker checker\\fd_core_broker_request\\fd_core_broker_request\\controllers\\brokermastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60C8987A-B1FE-467C-BFEE-2742150E2852}|FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST.csproj|solutionrelative:fd_core_broker_request\\controllers\\brokermastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F31AC9CA-17AB-4AEE-B4DC-A95BF486F333}|FD_CORE_BROKER_REQUEST_DAL\\FD_CORE_BROKER_REQUEST_DAL.csproj|d:\\vishnu t\\broker maker checker\\fd_core_broker_request\\fd_core_broker_request_dal\\connectionstringmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F31AC9CA-17AB-4AEE-B4DC-A95BF486F333}|FD_CORE_BROKER_REQUEST_DAL\\FD_CORE_BROKER_REQUEST_DAL.csproj|solutionrelative:fd_core_broker_request_dal\\connectionstringmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F31AC9CA-17AB-4AEE-B4DC-A95BF486F333}|FD_CORE_BROKER_REQUEST_DAL\\FD_CORE_BROKER_REQUEST_DAL.csproj|d:\\vishnu t\\broker maker checker\\fd_core_broker_request\\fd_core_broker_request_dal\\brokermaster_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F31AC9CA-17AB-4AEE-B4DC-A95BF486F333}|FD_CORE_BROKER_REQUEST_DAL\\FD_CORE_BROKER_REQUEST_DAL.csproj|solutionrelative:fd_core_broker_request_dal\\brokermaster_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC088E2C-938C-4B16-8434-62A2A0C81269}|FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj|d:\\vishnu t\\broker maker checker\\fd_core_broker_request\\fd_core_broker_request_bo\\codeselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC088E2C-938C-4B16-8434-62A2A0C81269}|FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj|solutionrelative:fd_core_broker_request_bo\\codeselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC088E2C-938C-4B16-8434-62A2A0C81269}|FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj|d:\\vishnu t\\broker maker checker\\fd_core_broker_request\\fd_core_broker_request_bo\\brokermaster_bo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC088E2C-938C-4B16-8434-62A2A0C81269}|FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj|solutionrelative:fd_core_broker_request_bo\\brokermaster_bo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC088E2C-938C-4B16-8434-62A2A0C81269}|FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj|d:\\vishnu t\\broker maker checker\\fd_core_broker_request\\fd_core_broker_request_bo\\applayoutmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC088E2C-938C-4B16-8434-62A2A0C81269}|FD_CORE_BROKER_REQUEST_BO\\FD_CORE_BROKER_REQUEST_BO.csproj|solutionrelative:fd_core_broker_request_bo\\applayoutmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87B3A9F7-8CD5-4713-91DE-03FF0BF00B5E}|FD_CORE_BROKER_REQUEST_BAL\\FD_CORE_BROKER_REQUEST_BAL.csproj|d:\\vishnu t\\broker maker checker\\fd_core_broker_request\\fd_core_broker_request_bal\\console_bal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87B3A9F7-8CD5-4713-91DE-03FF0BF00B5E}|FD_CORE_BROKER_REQUEST_BAL\\FD_CORE_BROKER_REQUEST_BAL.csproj|solutionrelative:fd_core_broker_request_bal\\console_bal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87B3A9F7-8CD5-4713-91DE-03FF0BF00B5E}|FD_CORE_BROKER_REQUEST_BAL\\FD_CORE_BROKER_REQUEST_BAL.csproj|d:\\vishnu t\\broker maker checker\\fd_core_broker_request\\fd_core_broker_request_bal\\brokermaster_bal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87B3A9F7-8CD5-4713-91DE-03FF0BF00B5E}|FD_CORE_BROKER_REQUEST_BAL\\FD_CORE_BROKER_REQUEST_BAL.csproj|solutionrelative:fd_core_broker_request_bal\\brokermaster_bal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BrokerMasterController.cs",
+              "DocumentMoniker": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST\\Controllers\\BrokerMasterController.cs",
+              "RelativeDocumentMoniker": "FD_CORE_BROKER_REQUEST\\Controllers\\BrokerMasterController.cs",
+              "ToolTip": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST\\Controllers\\BrokerMasterController.cs",
+              "RelativeToolTip": "FD_CORE_BROKER_REQUEST\\Controllers\\BrokerMasterController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:45:20.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConnectionStringManager.cs",
+              "DocumentMoniker": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_DAL\\ConnectionStringManager.cs",
+              "RelativeDocumentMoniker": "FD_CORE_BROKER_REQUEST_DAL\\ConnectionStringManager.cs",
+              "ToolTip": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_DAL\\ConnectionStringManager.cs",
+              "RelativeToolTip": "FD_CORE_BROKER_REQUEST_DAL\\ConnectionStringManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:45:13.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BrokerMaster_Dal.cs",
+              "DocumentMoniker": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_DAL\\BrokerMaster_Dal.cs",
+              "RelativeDocumentMoniker": "FD_CORE_BROKER_REQUEST_DAL\\BrokerMaster_Dal.cs",
+              "ToolTip": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_DAL\\BrokerMaster_Dal.cs",
+              "RelativeToolTip": "FD_CORE_BROKER_REQUEST_DAL\\BrokerMaster_Dal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:45:11.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CodeSelect.cs",
+              "DocumentMoniker": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\CodeSelect.cs",
+              "RelativeDocumentMoniker": "FD_CORE_BROKER_REQUEST_BO\\CodeSelect.cs",
+              "ToolTip": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\CodeSelect.cs",
+              "RelativeToolTip": "FD_CORE_BROKER_REQUEST_BO\\CodeSelect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:45:08.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BrokerMaster_Bo.cs",
+              "DocumentMoniker": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\BrokerMaster_Bo.cs",
+              "RelativeDocumentMoniker": "FD_CORE_BROKER_REQUEST_BO\\BrokerMaster_Bo.cs",
+              "ToolTip": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\BrokerMaster_Bo.cs",
+              "RelativeToolTip": "FD_CORE_BROKER_REQUEST_BO\\BrokerMaster_Bo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:45:06.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppLayoutModel.cs",
+              "DocumentMoniker": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\AppLayoutModel.cs",
+              "RelativeDocumentMoniker": "FD_CORE_BROKER_REQUEST_BO\\AppLayoutModel.cs",
+              "ToolTip": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BO\\AppLayoutModel.cs",
+              "RelativeToolTip": "FD_CORE_BROKER_REQUEST_BO\\AppLayoutModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:45:03.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Console_Bal.cs",
+              "DocumentMoniker": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BAL\\Console_Bal.cs",
+              "RelativeDocumentMoniker": "FD_CORE_BROKER_REQUEST_BAL\\Console_Bal.cs",
+              "ToolTip": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BAL\\Console_Bal.cs",
+              "RelativeToolTip": "FD_CORE_BROKER_REQUEST_BAL\\Console_Bal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:45:01.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BrokerMaster_Bal.cs",
+              "DocumentMoniker": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BAL\\BrokerMaster_Bal.cs",
+              "RelativeDocumentMoniker": "FD_CORE_BROKER_REQUEST_BAL\\BrokerMaster_Bal.cs",
+              "ToolTip": "D:\\Vishnu T\\Broker Maker Checker\\FD_CORE_BROKER_REQUEST\\FD_CORE_BROKER_REQUEST_BAL\\BrokerMaster_Bal.cs",
+              "RelativeToolTip": "FD_CORE_BROKER_REQUEST_BAL\\BrokerMaster_Bal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:44:51.795Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

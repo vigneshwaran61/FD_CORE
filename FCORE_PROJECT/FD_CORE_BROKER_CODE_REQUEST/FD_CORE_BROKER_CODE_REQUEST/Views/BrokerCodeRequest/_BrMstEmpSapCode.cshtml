@@ -1,0 +1,54 @@
+﻿
+<div class="modal-dialog modal-dialog-scrollable modal-lg">
+    <div class="modal-content modalContCustm1">
+
+        <!-- Modal Header -->
+        <div class="modal-header">
+            <h5 class="modal-title">Employee Search</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <!-- Modal body -->
+        <div class="modal-body">
+            <div class="row">
+                <div class="col-xl-6 col-lg-6 col-md-6 col-sm-6 col-12">
+                    <div class="form-group formGroup2">
+                        <label for="lblFindModalEmpSapCode">Find</label>
+                        <div class="input-group">
+                            <input type="text" class="form-control" id="txtFindModalEmpSapCode" />
+                            <div class="input-group-append">
+                                <button class="btn btn-primary btnInpGrp" type="button" id="btnModalEmpSapCode">Find</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="table-responsive">
+                        <table class="table table-sm table-bordered table-hover" id="tbldetailEmpSapCode">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Select</th>
+                                    <th scope="col">Employee No</th>
+                                    <th scope="col">Employee Name</th>
+                                    <th scope="col">Company Name</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div id="EmpCodenav"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal footer -->
+        <div class="modal-footer">
+
+            <button type="button" class="btn btn-primary btnPrimary1 ml-3" data-bs-dismiss="modal" id="btnModalEmpSapCodeOk">Ok</button>
+            <button type="button" class="btn btn-primary btnPrimary1" data-bs-dismiss="modal" onclick="ClearMobilizedBy()">Cancel</button>
+        </div>
+
+    </div>
+</div>

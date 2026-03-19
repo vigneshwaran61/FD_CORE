@@ -1,0 +1,648 @@
+﻿@inject IConfiguration Configuration;
+@{
+    ViewData["Title"] = "Index";
+    Layout = "_Layout";
+    string CDNRootPath = @Configuration["AppSettings:AppCssCDNPath"];
+}
+@*cdn_path added below line*@
+<link rel="stylesheet" href="@String.Concat(CDNRootPath,"lib/datetextentry/jquery-datetextentry.min.css")" />
+@*<link rel="stylesheet" href="https://uat-fixeddeposit.mfeka.com:4431/WA_FD_CORE_CDN_DEV_V1/lib/datetextentry/jquery-datetextentry.min.css" />
+*@
+<div class="row">
+    <div class="container-fluid">
+        <div class="TopBarNotification">
+            <div class="TopBarDiv" id="lblmsg">
+                Application Message Center :
+                <span id="SpanError"></span>
+                <button type="button" class="btn-close py-1 float-end" id="btnCloseAppMsgCen" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="pageContentInner" id="divMain">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label for="txtBrokerCode">Code</label>
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Search" id="txtBrokerCode" style='text-transform:uppercase' maxlength="10" tabindex=1 />
+                        <div class="input-group-text">
+                            <button class="btn btn-primary btnInpGrp" type="button" id="ModalCode" tabindex=2>
+                                Select
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label for="txtNewRecord">&nbsp;</label>
+                    <input type="text" class="form-control" id="txtNewRecord" style='text-transform:uppercase' />
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12" id="dvBrokerStatus">
+                <div class="form-group formGroup2">
+                    <label>Broker Status<span class="colorRed">*</span></label>
+                    <select class="form-select" id="ddlBrkStatus">
+                        <option>Select</option>
+                        <option selected="selected">ACTIVE</option>
+                        <option>DEACTIVE</option>
+                    </select>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12" id="dvbtnBrokerStatus">
+                <div class="form-group formGroup2">
+                    <label>&nbsp;</label>
+                    <button class="btn btn-primary btnImgPrimary1 m-1 mx-2" style="height: 22px;font-size: 16px;" type="button" id="btnActive">Active</button>
+                </div>
+            </div>
+
+        </div>
+        <div class="w-100 border-bottom border-secondary mb-2"></div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6 col-12">
+                <div class="form-group formGroup2">
+                    <label for="txtBrokerName">Name<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" placeholder="" maxlength="50" id="txtBrokerName" tabindex=3 style='text-transform:uppercase' />
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label for="txtTaxCode">Tax Status<span class="colorRed">*</span></label>
+                    <div class="input-group">
+                        <input type="text" id="txtTaxCode" class="form-control" maxlength="5" tabindex=4 style='text-transform:uppercase' />
+                        <div class="input-group-text">
+                            <button class="btn btn-primary btnInpGrp" type="button" tabindex=5 id="ModalTax">Select</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label style="visibility:hidden">Tax Status<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" id="txtTaxStatus" maxlength="50" readonly>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label for="txtBranchCode">Branch<span class="colorRed">*</span></label>
+                    <div class="input-group">
+                        <input type="text" id="txtBranchCode" class="form-control" maxlength="50" tabindex=5 style='text-transform:uppercase' />
+                        <div class="input-group-text">
+                            <button class="btn btn-primary btnInpGrp" type="button" id="ModalBranch" tabindex=6>Select</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label style="visibility: hidden;">Branch<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" id="txtBranch" readonly maxlength="50" style='text-transform:uppercase'>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label for="txtBrokerGroupCD">Group CD</label>
+                    <div class="input-group">
+                        <input type="text" id="txtBrokerGroupCD" class="form-control" maxlength="5" tabindex=7 style='text-transform:uppercase' />
+                        <div class="input-group-text">
+                            <button class="btn btn-primary btnInpGrp" type="button" id="ModalGroupCD" tabindex=8>Select</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label style="visibility: hidden;">Group CD</label>
+                    <input type="text" class="form-control" id="txtBrokerGroupDescription" readonly style='text-transform:uppercase'>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label for="txtPan">PAN<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control RemoveAllSpace" id="txtPan" maxlength="18" tabindex=9 style='text-transform:uppercase' />
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Payment Type</label>
+                    <select id="ddlPaymentType" class="form-select form-control1" tabindex=10>
+                    </select>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Bank MICR</label>
+                    <div class="input-group">
+                        <input type="text" id="txtBankMICR" class="form-control" maxlength="9" style='text-transform:uppercase' />
+                        <div class="input-group-text">
+                            <button class="btn btn-primary btnInpGrp" type="button" id="ModalBankMICR">Select</button>
+                        </div>
+                    </div>
+                </div><!-- /input-group -->
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>NEFT@*<span class="colorRed">*</span>*@</label>
+                    <input type="text" id="txtNEFT" class="form-control" readonly style='text-transform:uppercase'>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Bank Name</label>
+                    <input type="text" id="txtBankName" class="form-control" readonly style='text-transform:uppercase'>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Bank Branch</label>
+                    <input type="text" id="txtBankBranch" class="form-control" readonly style='text-transform:uppercase'>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>A/C Type<span class="colorRed">*</span></label>
+                    <select class="form-select form-control1" id="ddlAccountType" tabindex=15 style='text-transform:uppercase'>
+                    </select>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>A/C No.<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" id="txtAccountNo" maxlength="18" style='text-transform:uppercase' placeholder="" tabindex=16>
+                </div>
+            </div>
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6 col-12">
+                <div class="form-group formGroup2">
+                    <label>Email ID<span class="colorRed"></span></label>
+                    <input type="text" class="form-control RemoveAllSpace" maxlength="50" style="text-transform:uppercase" id="txtEmialId" placeholder="" tabindex=17>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>DOB / Inc. Dt<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" id="txtDOBInc" style='text-transform:uppercase' placeholder="" tabindex=18>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Phone</label>
+                    <input type="text" class="form-control" id="txtphone" maxlength="40" style='text-transform:uppercase' placeholder="" tabindex=19>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Mobile<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" id="txtMobile" maxlength="10" style='text-transform:uppercase' placeholder="" tabindex=20>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Taluka</label>
+                    <input type="text" class="form-control" id="txtTaluk" style='text-transform:uppercase' tabindex=28 maxlength="40">
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Contact</label>
+                    <input type="text" class="form-control" id="txtContact" style='text-transform:uppercase' maxlength="50" placeholder="" tabindex=21>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>District</label>
+                    <input type="text" class="form-control" id="txtDistrict" style='text-transform:uppercase' maxlength="40" tabindex="29">
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Premises<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" id="txtPremises" style='text-transform:uppercase' maxlength="40" placeholder="" tabindex=22>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>State<span class="colorRed">*</span></label>
+                    <div class="input-group">
+                        <input type="text" id="txtstate" class="form-control" maxlength="30" tabindex=31 style='text-transform:uppercase' />
+                        <div class="input-group-text">
+                            <button class="btn btn-primary btnInpGrp" type="button" id="ModalState">Select</button>
+                        </div>
+                    </div>
+                </div><!-- /input-group -->
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label style="visibility: hidden;">State Name<span class="colorRed">*</span></label>
+
+                    <input type="text" class="form-control" id="txtstateName" maxlength="40" placeholder="" style='text-transform:uppercase' readonly>
+
+                </div><!-- /input-group -->
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>PB No.</label>
+                    <input type="text" class="form-control" id="txtPBNo" placeholder="" maxlength="40" style='text-transform:uppercase' tabindex=23>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Pincode<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" id="txtPinCode" maxlength="6" placeholder="" style='text-transform:uppercase' tabindex=30>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Road Name</label>
+                    <input type="text" class="form-control" id="txtRoadName" maxlength="40" placeholder="" style='text-transform:uppercase' tabindex=24>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Place</label>
+                    <input type="text" class="form-control" id="txtPlace" maxlength="40" placeholder="" style='text-transform:uppercase' tabindex=25>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>RM Code<span class="colorRed">*</span></label>
+                    <div class="input-group">
+                        <input type="text" id="txtRMCode" maxlength="10" class="form-control" tabindex=31 style='text-transform:uppercase' />
+                        <div class="input-group-text">
+                            <button class="btn btn-primary btnInpGrp" type="button" id="ModalRMCode" tabindex=32>Select</button>
+                        </div>
+                    </div>
+                </div><!-- /input-group -->
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label style="visibility: hidden;">RM Code<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" id="txtRMName" readonly>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>AMFI Ind</label>
+                    <select class="form-select form-control1" id="ddlAMFInd" tabindex=33>
+                        <option>Select</option>
+                        <option value="Y">Yes</option>
+                        <option selected="selected" value="N">No</option>
+                    </select>
+                    @* <input type="text" class="form-control" id="txtAMFInd" value="NO" maxlength="3" placeholder="" >*@
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Cert Name<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" id="txtCertName" style='text-transform:uppercase' placeholder="" tabindex=26>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>ARN No.</label>
+                    <input type="text" class="form-control" id="txtARNNo" style='text-transform:uppercase' tabindex=34>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>City Village</label>
+                    <input type="text" class="form-control" id="txtCityVillage" maxlength="40" style='text-transform:uppercase' placeholder="" tabindex=27>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>AMFI Valid Upto</label>
+                    <input type="text" class="form-control" maxlength="10" style='text-transform:uppercase' id="txtAMFIValidUpto" placeholder="" tabindex=35>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Service Tax No.</label>
+                    <input type="text" class="form-control" id="txtServiceTaxNo" style='text-transform:uppercase' maxlength="30" tabindex=36>
+                </div>
+            </div>
+            @*<div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                <label>Valid Upto</label>
+                <input type="text" class="form-control" id="txtServiceTaxNo">
+                </div>
+                </div>*@
+            @*<div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                <label>Tax No.</label>
+                <input type="text" class="form-control" id="txtServiceTaxNo">
+                </div>
+                </div>*@
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6 col-12">
+                <div class="form-group formGroup2">
+                    <label>Remarks</label>
+                    <input type="text" class="form-control" id="txtRemarks" maxlength="100" style='text-transform:uppercase' tabindex=37>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>ADO Y/N</label>
+                    <select class="form-select form-control1" id="ddlADOYesNo" tabindex=38>
+                        <option>Select</option>
+                        <option value="Y">Yes</option>
+                        <option selected="selected" value="N">No</option>
+                    </select>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12" id="dvAdoCode">
+                <div class="form-group formGroup2">
+                    <label>ADO Code</label>
+                    <div class="input-group">
+                        <input type="text" id="txtAdoCode" class="form-control" style='text-transform:uppercase' />
+                        <div class="input-group-text">
+                            <button class="btn btn-primary btnInpGrp" type="button" id="ModalAdoCode">Select</button>
+                        </div>
+                    </div>
+                </div><!-- /input-group -->
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12" id="dvAdoName">
+                <div class="form-group formGroup2">
+                    <label style="visibility:hidden;">&nbsp;</label>
+                    <div class="input-group">
+                        <input type="text" id="txtAdoName" class="form-control" readonly="readonly" style='text-transform:uppercase' />
+
+                    </div>
+                </div><!-- /input-group -->
+            </div>
+
+            @* NEW UPDATE BY SHASHI *@
+
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Aadhar No</label>
+                    <input type="text" class="form-control" id="txtAdharno" maxlength="4" style='text-transform:uppercase' placeholder="" tabindex=19>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Select ID Proof<span class="colorRed">*</span></label>
+                    <select class="form-select form-control1" id="ddlSelectedId" tabindex=38>
+                     
+                    </select>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Id Proof No<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" id="txtIdProofNo" style='text-transform:uppercase' tabindex=28 maxlength="40">
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12" id="ID_Exp_date">
+                <div class="form-group formGroup2">
+                    <label>Id Proof EXP Date<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" maxlength="10" style='text-transform:uppercase' id="dtIdExp" placeholder="" tabindex=35>
+                    @* <input type="text" class="form-control" id="dtIdExp" style='text-transform:uppercase' tabindex=28 maxlength="40"> *@
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Document for Address<span class="colorRed">*</span></label>
+                    <select class="form-select form-control1" id="ddlSelectedAddId" tabindex=38>
+                       
+                    </select>
+                </div>
+            </div>
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Address Proof No<span class="colorRed">*</span> </label>
+                    <input type="text" class="form-control" id="txtAddProofNo" style='text-transform:uppercase' maxlength="40" tabindex="29">
+                </div>
+            </div>
+
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12" id="ADD_Exp_date">
+                <div class="form-group formGroup2">
+                    <label>Add Proof EXP Date<span class="colorRed">*</span></label>
+                    <input type="text" class="form-control" maxlength="10" style='text-transform:uppercase' id="dtAddExp" placeholder="" tabindex=35>
+                    @* <input type="text" class="form-control" id="dtAddExp" style='text-transform:uppercase' tabindex=28 maxlength="40"> *@
+                </div>
+            </div>
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6 col-12">
+                <div class="form-group formGroup2">
+                    <label>Mobilized by Emp. SAP Code Other than FD Dept.<span class="colorRed">*</span></label>
+                    <div class="input-group">
+                        <input type="text" id="txtEmpSapCode" class="form-control" style='text-transform:uppercase' maxlength="15" tabindex=39 />
+                        <div class="input-group-text">
+                            <button class="btn btn-primary btnInpGrp" type="button" tabindex=40 id="ModalEmpSapCode">Select</button>
+                        </div>
+                    </div>
+                </div><!-- /input-group -->
+            </div>
+
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label style="visibility:hidden;">&nbsp;</label>
+                    <input type="text" class="form-control" id="txtMobilizedBy" style='text-transform:uppercase' readonly>
+                </div>
+            </div>
+
+            <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Agreement Date<span class="colorRed">*</span></label>
+                    <input type="text" id="txtAgreementDt" class="form-control" style='text-transform:uppercase' placeholder="">
+                </div>
+            </div>
+           @*  <div class="col-xl-2 col-lg-3 col-md-3 col-sm-4 col-12">
+                <div class="form-group formGroup2">
+                    <label>Kyc Verification</label>
+                    <select class="form-select form-control1" id="ddl_KycVerification" >
+                        <option>Select</option>
+                        <option value="V">Verified</option>
+                        <option selected="selected" value="P">Pending</option>
+                    </select>
+                </div>
+            </div> *@
+           
+                <div class="col-xl-4 col-lg-6 col-md-6 col-sm-8 col-12">
+                    <div class="form-group formGroup2">
+                    <label for="btn_DedupeResult" style="visibility:hidden;">Verify and Group Dedupe Results</label>
+                    <a class="btn btn-primary btnPrimary1 w-100" id="btn_DedupeResult">
+                        Verify and Group Dedupe Results
+                    </a>
+
+                    </div>
+                </div>
+           
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6 col-12">
+                <div class="form-group formGroup2">
+                    <label for="GstEntryNew" style="visibility:hidden;">GST Entry New/Existing</label>
+                    <a class="btn btn-primary btnPrimary1 w-100" tabindex=49 href="http://mmfslweb.mfeka.com:9070/GSTReg/GST/Register.aspx?key=P4kTMW/ggw8=" target="_blank">
+                        GST Entry New/Existing
+                    </a>
+                </div>
+            </div>
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6 col-12">
+                <div class="form-group formGroup2">
+                    <label>GST Number</label>
+                    <input type="text" class="form-control" id="txtGSTNumber" maxlength="18" readonly>
+                </div>
+            </div>
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-6 col-12">
+                <div class="form-group formGroup2">
+                    <label>GST State Code/Name</label>
+                    <input type="text" class="form-control" id="txtGSTStateCode" maxlength="18" readonly>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="card bg-light text-dark mb-2">
+            <div class="card-body px-2 py-0">
+                <div class="col-12">
+                    <h4 class="secHeadTextRed">History</h4>
+                </div>
+                <div class="row">
+                    <div class="col-xl-3 col-md-4 col-sm-6 col-12">
+                        <div class="form-group formGroup2">
+                            <label for="">Created By</label>
+                            <input type="text" class="form-control" id="txtCreatedBy" style='text-transform:uppercase' maxlength="30" readonly tabindex=52 />
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-md-4 col-sm-6 col-12">
+                        <div class="form-group formGroup2">
+                            <label for="">Created On</label>
+                            <input type="text" class="form-control" id="txtCreatedOn" style='text-transform:uppercase' maxlength="30" readonly tabindex=53 />
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-md-4 col-sm-6 col-12">
+                        <div class="form-group formGroup2">
+                            <label for="">Modified By</label>
+                            <input type="text" class="form-control" id="txtModifiedBy" style='text-transform:uppercase' maxlength="30" readonly tabindex=54 />
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-md-4 col-sm-6 col-12">
+                        <div class="form-group formGroup2">
+                            <label for="">Modified On</label>
+                            <input type="text" class="form-control" id="txtModifiedOn" style='text-transform:uppercase' maxlength="30" readonly tabindex=55 />
+                        </div>
+                    </div>
+                    <input type="hidden" class="form-control" id="txtUserid">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="modal" id="myModal">
+    <div class="modal-dialog modal-dialog-scrollable modal-md">
+        <div class="modal-content modalContCustm1">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h5 class="modal-title">Save Confirmation</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <!-- Modal body -->
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-12">
+                        @*<img src="images/wanttosave2.PNG" style="width:18%;">*@
+                        <h6>Do you want to save?</h6>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal footer -->
+            <div class="modal-footer">
+                <button type="submit" class="btn btn-primary btnPrimary1" data-bs-dismiss="modal" id="btnsaveBrokerMaster">Ok</button>
+                <button type="button" class="btn btn-primary btnPrimary1" data-bs-dismiss="modal" id="btnCancelBrokMast">Cancel</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div class="modal" id="mdlActivateModal">
+    <div class="modal-dialog modal-dialog-scrollable modal-md">
+        <div class="modal-content modalContCustm1">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h5 class="modal-title">Active/Deactivate Confirmation</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" id="btnClosePopUp" aria-label="Close"></button>
+            </div>
+
+            <!-- Modal body -->
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-12" id="dvActivemsg">
+                        @*<img src="images/wanttosave2.PNG" style="width:18%;">*@
+                        <h6>Do you want to Active this Broker?</h6>
+                    </div>
+                    <div class="col-12" id="dvDeActivemsg">
+                        @*<img src="images/wanttosave2.PNG" style="width:18%;">*@
+                        <h6>Do you want to cancel this Broker?</h6>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal footer -->
+            <div class="modal-footer">
+                <button type="submit" class="btn btn-primary btnPrimary1" data-bs-dismiss="modal" id="btnActDeactBrokerMaster">Ok</button>
+                <button type="button" class="btn btn-primary btnPrimary1" data-bs-dismiss="modal" id="btnActDeactCancel">Cancel</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="modal" id="myModalCode">
+    <partial name="_BrMstCode">
+</div>
+
+<!-- modal  Tax-->
+<div class="modal" id="myModalTaxStatus">
+    <partial name="_BrMstTaxStatus">
+</div>
+<!-- /.modal -->
+<!-- branch  Tax-->
+<div class="modal" id="myModalBranch">
+    <partial name="_BrMstBranch">
+</div>
+
+<!-- /.modal -->
+<!-- GroupCD  Tax-->
+<div class="modal" id="myModalGroupCD">
+    <partial name="_BrMstGroupCD">
+</div>
+<!-- /.modal -->
+<!-- myModalBankMICR  Tax-->
+<div class="modal" id="myModalBankMICR">
+    <partial name="_BrMstBankMICR">
+</div>
+<!-- /.modal -->
+<!-- State  Tax-->
+<div class="modal" id="myModalState">
+    <partial name="_BrMstState">
+</div>
+<!-- /.modal -->
+<!-- RMCode  Tax-->
+<div class="modal" id="myModalRMCode">
+    <partial name="_BrMstRmCode">
+</div>
+<!-- /.modal -->
+<!-- MobSAPCode  Tax-->
+<div class="modal" id="myModalEmpSapCode">
+    <partial name="_BrMstEmpSapCode">
+</div>
+<!-- /.modal -->
+@*cdn_path added below line*@
+<script type="text/javascript" src="@String.Concat(CDNRootPath,"lib/datetextentry/jquery-datetextentry.min.js")"></script>
+@*<script type="text/javascript" src="https://uat-fixeddeposit.mfeka.com:4431/WA_FD_CORE_CDN_DEV_V1/lib/datetextentry/jquery-datetextentry.min.js"></script>
+<script>
+    $('.class_dateInsert').datetextentry();
+</script>*@
+<script src="~/AppJs/BrokerMaster.js" type="text/javascript"></script>
+<script src="~/AppJs/Validation.js" type="text/javascript"></script>

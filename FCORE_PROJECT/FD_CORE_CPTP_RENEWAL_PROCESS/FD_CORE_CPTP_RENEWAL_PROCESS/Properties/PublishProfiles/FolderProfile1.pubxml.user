@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>\\172.30.0.194\aws_mig_nas\PublishFile\publish_UAT\FD_CORE_CPTP_RENEWAL</_PublishTargetUrl>
+    <History>True|2025-09-12T14:54:07.3898879Z||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

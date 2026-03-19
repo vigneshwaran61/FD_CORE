@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Extension">
+      <HintPath>\\172.30.0.194\aws_mig_nas\ShashiY\net6.0\DLL\Extension.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_DB_HELPER">
+      <HintPath>\\172.30.0.194\aws_mig_nas\ShashiY\net6.0\DLL\FD_CORE_DB_HELPER.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_MENU">
+      <HintPath>\\172.30.0.194\aws_mig_nas\ShashiY\net6.0\DLL\FD_CORE_MENU.dll</HintPath>
+    </Reference>
+    <Reference Include="FD_CORE_USER_SESSION">
+      <HintPath>\\172.30.0.194\aws_mig_nas\ShashiY\net6.0\DLL\FD_CORE_USER_SESSION.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
